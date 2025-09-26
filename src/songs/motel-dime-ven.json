@@ -1,0 +1,115 @@
+{
+  "fileName": "motel-dime-ven.json",
+  "title": "Dime Ven",
+  "artist": "Motel",
+  "album": "Motel",
+  "tempo": 100,
+  "key": "C major",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "Arpegio / clean guitars con progresión C → Em → Am → F → Dm → G → Fm (repetido).  [oai_citation:1‡Cifra Club](https://www.cifraclub.com/motel/dime-ven/?utm_source=chatgpt.com)",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| C | Em | Am | F | Dm | G | Fm |",
+          "bass": "| C - | E - | A - | F - | D - | G - | F - |",
+          "annotation": "2 veces, luego entra verso."
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse 1",
+      "description": "Versos con progresión base, tonos suaves.",
+      "lines": [
+        {
+          "lyric": "Siento que me tocas sin ver / Que te apareces detrás de la pared / Detrás de mis recuerdos",
+          "guitar": "| C | Em | Am | Fm |",
+          "bass": "| C - | E - | A - | F - |"
+        },
+        {
+          "lyric": "Y siento las caricias de ayer / Aquellos labios que busco sin saber / Te quiero ver por dentro",
+          "guitar": "| C | Em | Am | Fm |",
+          "bass": "| C - | E - | A - | F - |"
+        },
+        {
+          "lyric": "Y entre las llamadas busqué / Un mensaje oculto encontré / Y es que quiero saber",
+          "guitar": "| Dm | Em | F | G |",
+          "bass": "| D - | E - | F - | G - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "name": "Chorus",
+      "description": "Estribillo con progresión similar y coro de fondo “dime ven ven…”.",
+      "lines": [
+        {
+          "lyric": "Dime que me crees, dime que me crees / Dime que sientes cuando me ves / O cuando me voy, cuando no estoy / Dime ven ven dime ven ven dime",
+          "guitar": "| C | Am | F | Fm |",
+          "bass": "| C - | A - | F - | F - |"
+        },
+        {
+          "lyric": "Dime otra vez, “nunca te olvidé” / Dime que quieres volverme a ver / Sin importar lo que vendrá / Dime ven ven dime ven ven dime",
+          "guitar": "| C | Am | F | Fm |",
+          "bass": "| C - | A - | F - | F - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "description": "Verso intermedio retomando progresión del verso 1.",
+      "lines": [
+        {
+          "lyric": "Cada espacio, cada lugar / Cada palabra inmortal que has repetido / Grabo en mi cuerpo tu sonido",
+          "guitar": "| C | Em | Am | Fm |",
+          "bass": "| C - | E - | A - | F - |"
+        },
+        {
+          "lyric": "Y cada vez que quiero soñar / Solo hace falta pensar en el inicio / Y en lo que nos traerá el destino",
+          "guitar": "| C | Em | Am | Fm |",
+          "bass": "| C - | E - | A - | F - |"
+        },
+        {
+          "lyric": "Busco en las palabras la fe / Las caricias fieles de ayer / Porque quiero saber",
+          "guitar": "| Dm | Em | F | G |",
+          "bass": "| D - | E - | F - | G - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-repeat",
+      "name": "Chorus (Repeat)",
+      "description": "Repetición del estribillo con más intensidad.",
+      "lines": [
+        {
+          "lyric": "Dime que me crees, dime que me crees / Dime que sientes cuando me ves / O cuando me voy, cuando no estoy / Dime ven ven dime ven ven dime",
+          "guitar": "| C | Am | F | Fm |",
+          "bass": "| C - | A - | F - | F - |"
+        },
+        {
+          "lyric": "Dime otra vez, “nunca te olvidé” / Dime que quieres volverme a ver / Sin importar lo que vendrá / Dime ven ven dime ven ven dime",
+          "guitar": "| C | Am | F | Fm |",
+          "bass": "| C - | A - | F - | F - |"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "description": "Cierre con repetición del riff de intro y fade-out.",
+      "lines": [
+        {
+          "lyric": "Dime ven ven dime ven ven dime",
+          "guitar": "| C | Em | Am | Fm | Dm | Em | F | G |",
+          "bass": "| C - | E - | A - | F - | D - | E - | F - | G - |",
+          "annotation": "Vuelve al riff de intro para cerrar o fundir."
+        }
+      ]
+    }
+  ]
+}

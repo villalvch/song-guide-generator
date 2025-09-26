@@ -1,0 +1,206 @@
+{
+  "title": "All These Things That I've Done",
+  "artist": "The Killers",
+  "album": "Hot Fuss",
+  "tempo": 116,
+  "key": "C major",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "Clean guitar arpeggios over C major. Drums enter halfway.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |",
+          "annotation": "Repeat x2, vocals enter on last bar."
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse 1",
+      "description": "Laid-back, clean guitars. Bass sparse.",
+      "lines": [
+        {
+          "lyric": "When there's nowhere else to run",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        },
+        {
+          "lyric": "Is there room for one more son? One more son",
+          "guitar": "| Am  | G  | F  | F |",
+          "bass": "| A - G - | F - F - |"
+        },
+        {
+          "lyric": "If you can hold on, if you can hold on, hold on",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "description": "Full band enters, 8th-note hi-hat groove.",
+      "lines": [
+        {
+          "lyric": "I wanna stand up, I wanna let go",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        },
+        {
+          "lyric": "You know, you know, no you don't, you don't",
+          "guitar": "| Am  | G  | F  | F |",
+          "bass": "| A - G - | F - F - |"
+        },
+        {
+          "lyric": "I wanna shine on, in the hearts of men",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        },
+        {
+          "lyric": "I want a meaning from the back of my broken hand",
+          "guitar": "| Am  | G  | F  | F |",
+          "bass": "| A - G - | F - F - |"
+        },
+        {
+          "lyric": "Another head aches, another heart breaks",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        },
+        {
+          "lyric": "I'm so much older than I can take",
+          "guitar": "| Am  | G  | F  | F |",
+          "bass": "| A - G - | F - F - |"
+        },
+        {
+          "lyric": "And my affection, well it comes and goes",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        },
+        {
+          "lyric": "I need direction to perfection, no no no no",
+          "guitar": "| Am  | G  | F  | F |",
+          "bass": "| A - G - | F - F - |"
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus-1",
+      "name": "Pre-Chorus",
+      "description": "Kick/snare accents, backing vocals enter.",
+      "lines": [
+        {
+          "lyric": "Help me out, yeah / You know you gotta help me out, yeah",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        },
+        {
+          "lyric": "Oh, don't you put me on the back burner",
+          "guitar": "| Am  | G  | F  | F |",
+          "bass": "| A - G - | F - F - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-1",
+      "name": "Chorus",
+      "description": "First big hook.",
+      "lines": [
+        {
+          "lyric": "You know you gotta help me out, yeah / And when there's nowhere else to run",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        },
+        {
+          "lyric": "Is there room for one more son? These changes ain't changing me",
+          "guitar": "| Am  | G  | F  | F |",
+          "bass": "| A - G - | F - F - |"
+        },
+        {
+          "lyric": "The cold-hearted boy I used to be",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus-2",
+      "name": "Pre-Chorus",
+      "description": "Reinforces the hook with more backing vocals.",
+      "lines": [
+        {
+          "lyric": "Yeah, you know you gotta help me out / Oh don't you put me on the back burner",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        },
+        {
+          "lyric": "You're gonna bring yourself down, yeah (repeat)",
+          "guitar": "| Am  | G  | F  | F |",
+          "bass": "| A - G - | F - F - |"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge (I Got Soul)",
+      "description": "Chant/vamp section. Snare on 2 & 4, tom fills, gospel backing vocals.",
+      "lines": [
+        {
+          "lyric": "I got soul, but I'm not a soldier (x8)",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        },
+        {
+          "lyric": "(Time, truth, and hearts)",
+          "guitar": "| Am  | G  | F  | F |",
+          "bass": "| A - G - | F - F - |"
+        }
+      ],
+      "annotation": "Crescendo with each repeat, guitars add overdriven octaves."
+    },
+    {
+      "id": "chorus-2",
+      "name": "Chorus",
+      "description": "Return to hook after vamp.",
+      "lines": [
+        {
+          "lyric": "Yeah, you know you gotta help me out / Oh, don't you put me on the back burner",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        },
+        {
+          "lyric": "You're gonna bring yourself down, yeah (repeat)",
+          "guitar": "| Am  | G  | F  | F |",
+          "bass": "| A - G - | F - F - |"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro / Hold On Reprise",
+      "description": "Drop to half-time, then build into last 'With all these things that I've done'.",
+      "lines": [
+        {
+          "lyric": "Over and in, last call for sin / While everyone's lost, the battle is won",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |"
+        },
+        {
+          "lyric": "With all these things that I've done / All these things that I've done",
+          "guitar": "| Am  | G  | F  | F |",
+          "bass": "| A - G - | F - F - |"
+        },
+        {
+          "lyric": "(Time, truth, and hearts) If you can hold on / If you can hold on",
+          "guitar": "| C  | F  | C  | F |",
+          "bass": "| C - F - | C - F - |",
+          "annotation": "Fade or final stop on C."
+        }
+      ]
+    }
+  ]
+}

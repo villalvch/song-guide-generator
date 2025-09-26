@@ -1,0 +1,126 @@
+{
+  "fileName": "dld-mi-vida.json",
+  "title": "Mi Vida",
+  "artist": "DLD",
+  "album": "—",
+  "tempo": 136,
+  "key": "C major",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "Arpegios suaves con guitarra limpia. 4 compases.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| C | Am | F | C |",
+          "bass": "| C - | Am - | F - | C - |",
+          "annotation": "Se repite antes de entrar al verso."
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse 1",
+      "description": "Guitarra acompañante; voz entra suave.",
+      "lines": [
+        {
+          "lyric": "Que, al fin te lo han contado, ¿no?",
+          "guitar": "| C | Cmaj7 |",
+          "bass": "| C - | C - |"
+        },
+        {
+          "lyric": "Bueno ya conoces mis defectos",
+          "guitar": "| Am | F |",
+          "bass": "| A - | F - |"
+        },
+        {
+          "lyric": "Si anduve con este y con aquel / Con esta y con aquella / Con esto y con aquello",
+          "guitar": "| Dm | F | G | C |",
+          "bass": "| D - | F - | G - | C - |"
+        },
+        {
+          "lyric": "Que, te vas a deshacer de mí / No, no digas nada te comprendo",
+          "guitar": "| C | Cmaj7 |",
+          "bass": "| C - | C - |"
+        },
+        {
+          "lyric": "Que temes que un hombre como yo / Te va hacer mucho mal y eso no es cierto",
+          "guitar": "| Am | F | Dm | F |",
+          "bass": "| A - | F - | D - | F - |"
+        },
+        {
+          "lyric": "Yo he rodado de acá para allá / Fui de todo y sin medida",
+          "guitar": "| G | C |",
+          "bass": "| G - | C - |"
+        },
+        {
+          "lyric": "Pero te juro por Dios que nunca llorarás / Por lo que fue mi vida",
+          "guitar": "| F | G | C |",
+          "bass": "| F - | G - | C - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "description": "Mismo acompañamiento que verso 1 con más presencia instrumental.",
+      "lines": [
+        {
+          "lyric": "Que, al fin te lo han contado amor / Seguro que te han dicho ten cuidado",
+          "guitar": "| C | Cmaj7 | Am | F |",
+          "bass": "| C - | C - | A - | F - |"
+        },
+        {
+          "lyric": "Que un hombre que ha sido como yo / Acaba por volver a su pasado",
+          "guitar": "| Dm | F | G | C |",
+          "bass": "| D - | F - | G - | C - |"
+        },
+        {
+          "lyric": "No, no puedo responder amor / Lo único que sé es que te amo",
+          "guitar": "| C | Cmaj7 | Am | F |",
+          "bass": "| C - | C - | A - | F - |"
+        },
+        {
+          "lyric": "Y eso no hay fuerza ni ley / Que lo pueda mover eso es sagrado",
+          "guitar": "| Dm | F | G | C |",
+          "bass": "| D - | F - | G - | C - |"
+        },
+        {
+          "lyric": "Yo he rodado de acá para allá / Fui de todo y sin medida",
+          "guitar": "| F | G | C |",
+          "bass": "| F - | G - | C - |"
+        },
+        {
+          "lyric": "Pero te juro por Dios que nunca llorarás / Por lo que fue mi vida",
+          "guitar": "| F | G | C |",
+          "bass": "| F - | G - | C - |"
+        },
+        {
+          "lyric": "Yo he rodado de acá para allá / Fui de todo y sin medida",
+          "guitar": "| F | G | C |",
+          "bass": "| F - | G - | C - |"
+        },
+        {
+          "lyric": "Pero te juro por Dios tú no pagarás / Por lo que fue mi vida",
+          "guitar": "| F | G | C |",
+          "bass": "| F - | G - | C - |"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "description": "Repetición del cierre del verso 2, se desvanece en C.",
+      "lines": [
+        {
+          "lyric": "Por lo que fue mi vida",
+          "guitar": "| C | F | G | C |",
+          "bass": "| C - | F - | G - | C - |",
+          "annotation": "Fundido final."
+        }
+      ]
+    }
+  ]
+}

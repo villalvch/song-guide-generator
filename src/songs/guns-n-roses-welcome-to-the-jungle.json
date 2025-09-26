@@ -1,0 +1,111 @@
+{
+  "fileName": "guns-n-roses-welcome-to-the-jungle.json",
+  "title": "Welcome to the Jungle",
+  "artist": "Guns N' Roses",
+  "album": "Appetite for Destruction",
+  "tempo": 123,
+  "key": "E♭ (recording tuned down 1/2 step; play with A shapes)",
+  "timeSignature": "4/4",
+  "tuningNote": "Original recording guitars tuned down a semitone (E♭ tuning). Many lessons present shapes in A (played down 1/2 step to match recording).",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro (Main Riff)",
+      "description": "Signature chugging riff with the A–C–C#–A chromatic figure and palm-muted 16ths. Lead harmony layers and delay on the very first note in some versions.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| A5 (x2) | A5 (A C C# A motif) | A5 (hold) | A5 |",
+          "bass": "| A - - - | A - - - | A - - - | A - - - |",
+          "annotation": "Play with heavy palm mute for the chugging 16ths; accent the chromatic A–C–C#–A figure (Slash lead) before verse. See lesson tabs for exact single-note runs."
+        }
+      ]
+    },
+    {
+      "id": "verse",
+      "name": "Verse (Drive)",
+      "description": "Power-chord driven verse. Use A-shape power chords (sounding a half-step lower on recording). Muted rhythm and occasional single-note fills.",
+      "lines": [
+        {
+          "lyric": "Welcome to the jungle, we got fun and games / We got everything you want, honey, we know the names",
+          "guitar": "| A5 | G5 | D5 | A5 |",
+          "bass": "| A - | G - | D - | A - |"
+        },
+        {
+          "lyric": "We are the people that can find whatever you may need / If you got the money, honey, we got your disease",
+          "guitar": "| A5 | G5 | D5 | A5 |",
+          "bass": "| A - | G - | D - | A - |",
+          "annotation": "Repeat pattern; add Slash fills between lyrical lines as in the recording."
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus",
+      "name": "Pre-Chorus / Build",
+      "description": "Lift with open power chords and a compressed lead lick; brief harmonic shifts into minor/blues phrases before chorus.",
+      "lines": [
+        {
+          "lyric": "It's a jungle, welcome to the jungle / Watch it bring you to your knees",
+          "guitar": "| C5 | G5 | C5 | (fill) |",
+          "bass": "| C - | G - | C - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "name": "Chorus (Hook)",
+      "description": "Big, anthemic hook. Simple repeated riff: A5 → G5 → D5 with strong downstrokes and crashes.",
+      "lines": [
+        {
+          "lyric": "Welcome to the jungle / I wanna see you bleed",
+          "guitar": "| A5 / / / | G5 / / / | D5 / / / | A5 / / / |",
+          "bass": "| A - - - | G - - - | D - - - | A - - - |"
+        },
+        {
+          "lyric": "And when you're high you never want to come down / Down, down, down",
+          "guitar": "| A5 / / / | G5 / / / | D5 / / / | A5 / / / |",
+          "bass": "| A - - - | G - - - | D - - - | A - - - |"
+        }
+      ]
+    },
+    {
+      "id": "interlude",
+      "name": "Interlude / Groove",
+      "description": "Riff vamp over A5 / G5 with palm-muted accents and single-note fills; use space for guitar lead phrasing.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| A5 | G5 | A5 | G5 |  x4",
+          "bass": "| A - | G - | A - | G - |",
+          "annotation": "Vamp repeats lead into solo section; tastefully add fills."
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "name": "Guitar Solo",
+      "description": "Solo sits over a C5 / G5 / C5 vamp then returns to the A/G vamp. Slash uses pentatonic/blues phrasing (played with bends, slides, vibrato).",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| C5 | G5 | C5 | C5 | D5 | A5 | D5 | (E7#9 tag) |",
+          "bass": "| C - | G - | C - | C - | D - | A - | D - | E - |",
+          "annotation": "If you want, I can transcribe the solo into tab—would you like full solo tab?"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro / Tag",
+      "description": "Repeat chorus/vamp with added lead fills; finish on sustained A or E7#9 vamp depending on arrangement.",
+      "lines": [
+        {
+          "lyric": "Welcome to the jungle / It's gonna bring you down",
+          "guitar": "| A5 / / / | G5 / / / | D5 / / / | A5 (hold) |",
+          "bass": "| A - - - | G - - - | D - - - | A ~~~~~ |",
+          "annotation": "End with big crashes; live arrangements sometimes extend vamp for audience callouts."
+        }
+      ]
+    }
+  ]
+}

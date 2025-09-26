@@ -1,0 +1,130 @@
+{
+  "fileName": "motel-y-te-vas.json",
+  "title": "Y te vas",
+  "artist": "Motel",
+  "album": "17",
+  "tempo": 111,
+  "key": "Bb major",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "Riff de guitarra / bajo basado en Gm-D# repetido ×2 antes de los versos.  [oai_citation:1‡Cifra Club](https://www.cifraclub.com.br/motel/y-te-vas/kmhhgw.html?utm_source=chatgpt.com)",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| Gm | D# |  ×2",
+          "bass": "| G - | D# - |",
+          "annotation": "Se repite dos veces antes de entrar al verso."
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse",
+      "description": "Verso lírico con acompañamiento suave con acordes Bb, F, Cm, D#.  [oai_citation:2‡Cifra Club](https://www.cifraclub.com.br/motel/y-te-vas/kmhhgw.html?utm_source=chatgpt.com)",
+      "lines": [
+        {
+          "lyric": "Y te vas",
+          "guitar": "| A# |",
+          "bass": "| A# - - - |"
+        },
+        {
+          "lyric": "Deslizando en la oportunidad / Para escapar",
+          "guitar": "| F | Cm | D# |",
+          "bass": "| F - | Cm - | D# - |"
+        },
+        {
+          "lyric": "A veces siento que la vida / es una cosa que nos deja",
+          "guitar": "| Gm | D# |",
+          "bass": "| G - | D# - |"
+        },
+        {
+          "lyric": "nos aleja, nos refleja / y nos alienta sin más",
+          "guitar": "| Gm | D# |",
+          "bass": "| G - | D# - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "description": "Segundo verso, misma progresión que el primero.",
+      "lines": [
+        {
+          "lyric": "Hay tantas veces que quisiera protegerte / Y de repente, simplemente, lentamente, volteas",
+          "guitar": "| Gm | D# | A# | F | Cm | D# |",
+          "bass": "| G - | D# - | A# - | F - | Cm - | D# - |"
+        },
+        {
+          "lyric": "Y te vas / Deslizando en la oportunidad / De dividir al tiempo para escapar",
+          "guitar": "| A# | F | Cm | D# |",
+          "bass": "| A# - | F - | Cm - | D# - |"
+        },
+        {
+          "lyric": "La distancia es una eternidad / Y no te puedes detener a esperar",
+          "guitar": "| Gm | D# | A# |",
+          "bass": "| G - | D# - | A# - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "name": "Chorus",
+      "description": "Estribillo con la progresión principal y coro de fondo.",
+      "lines": [
+        {
+          "lyric": "Puedo decirte tantas cosas que quisiera / Me dijeras, me pidieras, me pudieras prometer algo más",
+          "guitar": "| Gm | D# | A# | F | Cm | D# |",
+          "bass": "| G - | D# - | A# - | F - | Cm - | D# - |"
+        },
+        {
+          "lyric": "Pero el silencio de tus labios es el precio que te debo / pues te quiero y no te quiero dejarte",
+          "guitar": "| Gm | D# | A# | F | Cm | D# |",
+          "bass": "| G - | D# - | A# - | F - | Cm - | D# - |"
+        },
+        {
+          "lyric": "Y te vas / Deslizando en la oportunidad / De dividir al tiempo para escapar",
+          "guitar": "| A# | F | Cm | D# |",
+          "bass": "| A# - | F - | Cm - | D# - |"
+        },
+        {
+          "lyric": "La distancia es una eternidad / y no te puedes detener a esperar / Para esperar",
+          "guitar": "| A# | F | Cm | D# |",
+          "bass": "| A# - | F - | Cm - | D# - |"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge / Puente",
+      "description": "Parte introspectiva: “Entiendo que todo sucedió...” / elevando hacia el final.",
+      "lines": [
+        {
+          "lyric": "Entiendo que todo sucedió / A veces no creo en el adiós",
+          "guitar": "| A# | F | D# |",
+          "bass": "| A# - | F - | D# - |"
+        },
+        {
+          "lyric": "Pudiera decirte que me voy / Pudiera decirte a dónde voy y hoy / Y te vas / Deslizando en la oportunidad / De dividir al tiempo para escapar",
+          "guitar": "| A# | F | Cm | D# |",
+          "bass": "| A# - | F - | Cm - | D# - |"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "description": "Cierre con “Déjame llevarte una vez más…” hasta el final.",
+      "lines": [
+        {
+          "lyric": "Déjame llevarte una vez más / Y desde lejos junto a ti caminar / La distancia es una y nada más / Y para siempre yo te voy a esperar",
+          "guitar": "| A# | F | Cm | D# | Gm |",
+          "bass": "| A# - | F - | Cm - | D# - | G - |",
+          "annotation": "Sostenido final en Gm o retorno al riff de intro."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "fileName": "moderatto-ya-lo-veia-venir.json",
+  "title": "Ya lo veía venir",
+  "artist": "Moderatto",
+  "album": "Carishina / Singles era",
+  "tempo": 166,
+  "key": "D major",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro (Riff)",
+      "description": "Walk cromático (C–B–C–D) sobre D; feel punk-pop.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| D  (C B C D) | (C B) |",
+          "bass": "| D - - - | lead-in C–B |",
+          "annotation": "Según la cifra: ‘intro: D (C B C D) (C B)’; entra voz. "
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verso 1",
+      "description": "Acordes abiertos con acentos en 2 y 4.",
+      "lines": [
+        {
+          "lyric": "Dicen que a mi puerta / Ha llamado el amor es que lo / Nuestro no tiene solución",
+          "guitar": "| D | A | G | D  C  D |",
+          "bass": "| D - | A - | G - | D - C - D - |"
+        },
+        {
+          "lyric": "Sí, ya lo veía venir / Sé que la culpa no es tuya / Es de los dos pero / Hay un bloque de hielo entre tú y yo",
+          "guitar": "| D | A | G | D  (C  D) |",
+          "bass": "| D - | A - | G - | D - (C) - D - |"
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus-1",
+      "name": "Pre-Coro",
+      "description": "Sube dinámica; voz más al frente.",
+      "lines": [
+        {
+          "lyric": "No es que sea mala onda / Pero te lo voy a decir",
+          "guitar": "| Em | G | Bm | A |",
+          "bass": "| E - | G - | B - | A - |"
+        },
+        {
+          "lyric": "De alguien me he enamorado / Y con más fuerza que de ti",
+          "guitar": "| Em | G | Bm | A  G |",
+          "bass": "| E - | G - | B - | A - G - |"
+        },
+        {
+          "lyric": "Ya lo veía venir / Sí, ya lo veía venir",
+          "guitar": "| D | A |",
+          "bass": "| D - | A - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-1",
+      "name": "Coro",
+      "description": "Hook principal; backbeat fuerte.",
+      "lines": [
+        {
+          "lyric": "Y me bastó solo una noche / Para besarnos en el coche",
+          "guitar": "| Em | G | D | A |",
+          "bass": "| E - | G - | D - | A - |"
+        },
+        {
+          "lyric": "Sí y no me acordé de ti / Te juro no quería hacerlo / Pero al final te puse el cuerno",
+          "guitar": "| Em | G | (Em  G) | D |",
+          "bass": "| E - | G - | (E -  G -) | D - |"
+        },
+        {
+          "lyric": "Sí, ya lo veía venir",
+          "guitar": "| D |",
+          "bass": "| D ~~~~~ |",
+          "annotation": "Pequeño break en D para respirar."
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verso 2",
+      "description": "Vuelve groove del verso; añade guit. 2 en octavas.",
+      "lines": [
+        {
+          "lyric": "Sé que me he portado / Muy mal y me encantó ya / No me llames lo nuestro se acabó / Si es el amor juvenil",
+          "guitar": "| D | A | G | D |",
+          "bass": "| D - | A - | G - | D - |"
+        },
+        {
+          "lyric": "Y sé que esto nos / Causa terror y decepción / A mí me gusta sentir el descontrol, / Si es el amor juvenil",
+          "guitar": "| D | A | G | D |",
+          "bass": "| D - | A - | G - | D - |"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Puente",
+      "description": "Parte hablada/cantada; tensión previa al coro.",
+      "lines": [
+        {
+          "lyric": "Regrésame las fotos y / Los discos de Moderatto / Sé que vas a decir que soy de lo peor / Y que soy un asco (¡qué poca madre!)",
+          "guitar": "| Em | G | Bm | Em | G | Bm | A  G | A | D |",
+          "bass": "| E - | G - | B - | E - | G - | B - | A - G - | A - | D - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-2",
+      "name": "Coro (Repeat)",
+      "description": "Repite progresión del coro 1.",
+      "lines": [
+        {
+          "lyric": "Y me bastó solo una noche / Para besarnos en el coche / Sí y no me acordé de ti…",
+          "guitar": "| Em | G | D | A | Em | G | D |",
+          "bass": "| E - | G - | D - | A - | E - | G - | D - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-3",
+      "name": "Verso 3 (Cierre A–B)",
+      "description": "Sección ‘Sabes lo nuestro no iba bien…’ que resuelve al último coro.",
+      "lines": [
+        {
+          "lyric": "Sabes lo nuestro no iba bien / No lo hagas difícil dame / Un beso y dime adiós,",
+          "guitar": "| G | D | A  (D  A) |",
+          "bass": "| G - | D - | A - (D - A -) |"
+        },
+        {
+          "lyric": "Pues si lo pienso dos tres veces / Me arrepiento sí señor",
+          "guitar": "| D/F# | G | D | F# |",
+          "bass": "| F# - | G - | D - | F# - |"
+        },
+        {
+          "lyric": "Sí, ya lo veía venir",
+          "guitar": "| D | A |",
+          "bass": "| D - | A - |"
+        }
+      ]
+    },
+    {
+      "id": "final-chorus",
+      "name": "Coro Final",
+      "description": "Último empuje; repetir y corte en D.",
+      "lines": [
+        {
+          "lyric": "Y me bastó solo una noche… / Te juro no quería hacerlo… / Pero al final te puse el cuerno…",
+          "guitar": "| Em | G | D | A | Em | G | D | A |",
+          "bass": "| E - | G - | D - | A - | E - | G - | D - | A - |"
+        },
+        {
+          "lyric": "Sí, ya lo veía venir (x2)",
+          "guitar": "| (Em  G) | D  (hold) |",
+          "bass": "| E -  G - | D ~~~~~ |",
+          "annotation": "Corte final en D."
+        }
+      ]
+    }
+  ]
+}

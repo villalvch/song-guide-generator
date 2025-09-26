@@ -1,0 +1,150 @@
+{
+  "fileName": "motel-uno-dos-y-tres.json",
+  "title": "Uno, Dos y Tres",
+  "artist": "Motel",
+  "album": "17",
+  "tempo": 111,
+  "key": "F major",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "Riff base con acordes C → Bb → F, repetido dos veces antes del verso (versión de Motel).",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| C | Bb | F | Bb |  ×2",
+          "bass": "| C - | Bb - | F - | Bb - |",
+          "annotation": "Base armónica inicial, suavemente."
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse 1",
+      "description": "Texto inicial, acompañamiento suave con esos acordes.",
+      "lines": [
+        {
+          "lyric": "Un, dos, tres, palabras de aliento\nY con el viento freno este momento",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Porque un, dos, tres platícame lento\nTodos tus sueños y todos tus cuentos",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Vamos, un, dos, tres, rompamos el hielo\nY en un instante toquemos el cielo",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Para detener por siempre el momento\nY así olvidarnos del maldito tiempo",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Porque ya lo ves, ya ves lo que siento\nUno, dos y tres",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Y al dejarte solo quiero ir a buscar tu fotografía\nPara mirarte como el otro día",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "description": "Continuación con misma progresión y más emoción.",
+      "lines": [
+        {
+          "lyric": "Tal vez quisiera irte a buscar sin avisar y encontrarme contigo\nLlevarte al cielo y regresar en un suspiro",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Es tan difícil aceptar y comprobar que me has enloquecido\nAsí que ven y escucha bien lo que te digo",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "name": "Chorus",
+      "description": "Estribillo con repetición del motivo “Un, dos, tres … corramos a vernos”.",
+      "lines": [
+        {
+          "lyric": "Un, dos, tres, corramos a vernos\nPara contarnos todos nuestros sueños",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Porque un, dos, tres revienta el estéreo\nY veo en tus ojos todo tu misterio",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Porque tú sabes, sabes que te quiero\nUno, dos y tres",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Y al dejarte solo puedo recordar tu fotografía\nPara mirarte como el otro día",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "description": "Parte de desarrollo / introspección que conduce al cierre.",
+      "lines": [
+        {
+          "lyric": "Tal vez quisiera irte a buscar sin avisar y encontrarme contigo\nLlevarte al cielo y regresar en un suspiro",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Es tan difícil aceptar y comprobar que me has enloquecido\nAsí que ven y escucha bien lo que te digo",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-final",
+      "name": "Chorus Final / Outro",
+      "description": "Repetición del estribillo con ad libs, incremento instrumental, fade-out.",
+      "lines": [
+        {
+          "lyric": "Un, dos, tres, corramos a vernos\nPara detener lo que queda del tiempo",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Y uno, dos, tres sabes bien lo que pienso\nY sabes que es verdad que te llevo por dentro",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Y uno, dos, tres y corremos a vernos\nY sin querer se revienta el estéreo",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |"
+        },
+        {
+          "lyric": "Y uno, dos, tres nos volvemos a ver y no me voy a detener\nTal vez quisiera irte a buscar sin avisar y encontrarme contigo\nLlevarte al cielo y regresar en un suspiro\nEs tan difícil aceptar y comprobar que me has enloquecido\nAsí que ven y escucha bien lo que te digo",
+          "guitar": "| C | Bb | F | Bb |",
+          "bass": "| C - | Bb - | F - | Bb - |",
+          "annotation": "Fade final en F o corte suave."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "fileName": "zoe-love.json",
+  "title": "Love",
+  "artist": "Zoé",
+  "album": "Rocanlover",
+  "tempo": 79,
+  "key": "Db major",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "Versión limpia con acordes base: G# → Cm → B → D# → A → …",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| G# | Cm | B | D# | A | G# | Cm | B | D# |",
+          "bass": "| G# - | C# - | B - | D# - | A - | G# - | C# - | B - | D# - |",
+          "annotation": "Se repite la progresión base antes de entrar al verso."
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse 1",
+      "description": "Introducción de voz, acordes según Cifra Club / La Cuerda.  [oai_citation:1‡Cifra Club](https://www.cifraclub.com/zoe/love/?utm_source=chatgpt.com)",
+      "lines": [
+        {
+          "lyric": "En tu planeta me quedé / Fue por un tiempo y nunca fue mi plan",
+          "guitar": "| G# | Cm | B | D# | A |",
+          "bass": "| G# - | C# - | B - | D# - | A - |"
+        },
+        {
+          "lyric": "Pero mi nave se averió / Y ahora estoy perdido aquí",
+          "guitar": "| G# | Cm | B | D# |",
+          "bass": "| G# - | C# - | B - | D# - |"
+        },
+        {
+          "lyric": "En mañanas con tres soles / Y múltiples visiones",
+          "guitar": "| C# | F# | C# | B |",
+          "bass": "| C# - | F# - | C# - | B - |"
+        },
+        {
+          "lyric": "Montañas transparentes / Anémonas de luz / Partículas de amor y recuerdos de ti",
+          "guitar": "| F# | C# | B | F# | C# | B |",
+          "bass": "| F# - | C# - | B - | F# - | C# - | B - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "name": "Chorus",
+      "description": "Hook repetido “Love, love, love…”, progresión: B → F# → C#  [oai_citation:2‡Cifra Club](https://www.cifraclub.com/zoe/love/?utm_source=chatgpt.com)",
+      "lines": [
+        {
+          "lyric": "Love, love, love",
+          "guitar": "| B | F# | C# |",
+          "bass": "| B - | F# - | C# - |"
+        },
+        {
+          "lyric": "Love, love, love, love, love",
+          "guitar": "| B | F# | C# |",
+          "bass": "| B - | F# - | C# - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "description": "Repite progresión de verse 1.",
+      "lines": [
+        {
+          "lyric": "En tu planeta me quedé / Fue por un tiempo y nunca fue mi plan",
+          "guitar": "| G# | Cm | B | D# | A |",
+          "bass": "| G# - | C# - | B - | D# - | A - |"
+        },
+        {
+          "lyric": "Pero mi nave se averió / Y ahora estoy perdido aquí",
+          "guitar": "| G# | Cm | B | D# |",
+          "bass": "| G# - | C# - | B - | D# - |"
+        },
+        {
+          "lyric": "En montañas con tres soles / Y múltiples visiones",
+          "guitar": "| C# | F# | C# | B |",
+          "bass": "| C# - | F# - | C# - | B - |"
+        },
+        {
+          "lyric": "Montañas transparentes / Anémonas de luz / Partículas de amor y recuerdos de ti",
+          "guitar": "| F# | C# | B | F# | C# | B |",
+          "bass": "| F# - | C# - | B - | F# - | C# - | B - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-repeat",
+      "name": "Chorus (Repeat)",
+      "description": "Repetición del hook “Love…”.",
+      "lines": [
+        {
+          "lyric": "Love, love, love",
+          "guitar": "| B | F# | C# |",
+          "bass": "| B - | F# - | C# - |"
+        },
+        {
+          "lyric": "Love, love, love, love, love, love",
+          "guitar": "| B | F# | C# |",
+          "bass": "| B - | F# - | C# - |"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "description": "Última repetición del hook con fade-out.",
+      "lines": [
+        {
+          "lyric": "Love, love, love, love, love",
+          "guitar": "| B | F# | C# |",
+          "bass": "| B - | F# - | C# - |",
+          "annotation": "Fade o sostenido en C#."
+        }
+      ]
+    }
+  ]
+}

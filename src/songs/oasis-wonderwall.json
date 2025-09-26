@@ -1,0 +1,163 @@
+{
+  "fileName": "oasis-wonderwall.json",
+  "title": "Wonderwall",
+  "artist": "Oasis",
+  "album": "What’s the Story Morning Glory?",
+  "tempo": 87,
+  "key": "F# minor",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro / Verse progression",
+      "description": "Riff con acordes Em7 → G → Dsus4 → A7sus4, repetido.  [oai_citation:1‡Lauren Bateman Guitar](https://www.laurenbateman.com/wonderwall-chord-chart/?utm_source=chatgpt.com)",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| Em7 | G | Dsus4 | A7sus4 |  ×4",
+          "bass": "| E - | G - | D - | A - |",
+          "annotation": "Se repite como acompañamiento vocal también."
+        }
+      ]
+    },
+    {
+      "id": "verse",
+      "name": "Verse",
+      "description": "Misma progresión que Intro: Em7 – G – Dsus4 – A7sus4.  [oai_citation:2‡Lauren Bateman Guitar](https://www.laurenbateman.com/wonderwall-chord-chart/?utm_source=chatgpt.com)",
+      "lines": [
+        {
+          "lyric": "Today is gonna be the day that they're gonna throw it back to you",
+          "guitar": "| Em7 | G | Dsus4 | A7sus4 |",
+          "bass": "| E - | G - | D - | A - |"
+        },
+        {
+          "lyric": "By now, you should've somehow realised what you gotta do",
+          "guitar": "| Em7 | G | Dsus4 | A7sus4 |",
+          "bass": "| E - | G - | D - | A - |"
+        },
+        {
+          "lyric": "I don't believe that anybody feels the way I do about you now",
+          "guitar": "| Em7 | G | Dsus4 | A7sus4 |",
+          "bass": "| E - | G - | D - | A - |"
+        },
+        {
+          "lyric": "And backbeat, the word is on the street that the fire in your heart is out",
+          "guitar": "| Em7 | G | Dsus4 | A7sus4 |",
+          "bass": "| E - | G - | D - | A - |"
+        },
+        {
+          "lyric": "I'm sure you've heard it all before, but you never really had a doubt",
+          "guitar": "| Em7 | G | Dsus4 | A7sus4 |",
+          "bass": "| E - | G - | D - | A - |"
+        },
+        {
+          "lyric": "I don't believe that anybody feels the way I do about you now",
+          "guitar": "| Em7 | G | Dsus4 | A7sus4 |",
+          "bass": "| E - | G - | D - | A - |"
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus",
+      "name": "Pre-Chorus",
+      "description": "Transición: Cadd9 → Dsus4 → Em7, construyendo hacia el coro.  [oai_citation:3‡musikalessons.com](https://www.musikalessons.com/blog/2016/07/wonderwall-chords/?utm_source=chatgpt.com)",
+      "lines": [
+        {
+          "lyric": "And all the roads we have to walk are winding",
+          "guitar": "| Cadd9 | Dsus4 | Em7 | Em7 |",
+          "bass": "| C - | D - | E - | E - |"
+        },
+        {
+          "lyric": "And all the lights that lead us there are blinding",
+          "guitar": "| Cadd9 | Dsus4 | Em7 | Em7 |",
+          "bass": "| C - | D - | E - | E - |"
+        },
+        {
+          "lyric": "There are many things that I would like to say to you / But I don't know how",
+          "guitar": "| Cadd9 | Dsus4 | G | F#/G | Em7 | Dsus4 | A7sus4 |",
+          "bass": "| C - | D - | G - | F#/G - | E - | D - | A - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "name": "Chorus",
+      "description": "Coro: Cadd9 → Em7 → G → Em7, repetido.  [oai_citation:4‡musikalessons.com](https://www.musikalessons.com/blog/2016/07/wonderwall-chords/?utm_source=chatgpt.com)",
+      "lines": [
+        {
+          "lyric": "Because maybe / You're gonna be the one that saves me",
+          "guitar": "| Cadd9 | Em7 | G | Em7 |",
+          "bass": "| C - | E - | G - | E - |"
+        },
+        {
+          "lyric": "And after all / You're my wonderwall",
+          "guitar": "| Cadd9 | Em7 | G | Em7 |",
+          "bass": "| C - | E - | G - | E - |"
+        },
+        {
+          "lyric": "I said maybe / (I said maybe) / You're gonna be the one that saves me (saves me)",
+          "guitar": "| Cadd9 | Em7 | G | Em7 |",
+          "bass": "| C - | E - | G - | E - |"
+        },
+        {
+          "lyric": "You're gonna be the one that saves me / (saves me / saves me / saves me)",
+          "guitar": "| Cadd9 | Em7 | G | Em7 |",
+          "bass": "| C - | E - | G - | E - |"
+        }
+      ]
+    },
+    {
+      "id": "post-chorus",
+      "name": "Post-Chorus / Bridge part",
+      "description": "Breve compás en 2/4 con G antes de volver al coro.  [oai_citation:5‡Lauren Bateman Guitar](https://www.laurenbateman.com/wonderwall-chord-chart/?utm_source=chatgpt.com)",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| G | (2/4) | A7sus4 |",
+          "bass": "| G - | | A - |",
+          "annotation": "2/4 measure con G, luego A7sus4 para volver al verso/coro"
+        }
+      ]
+    },
+    {
+      "id": "chorus-repeat",
+      "name": "Chorus (Repeat)",
+      "description": "Repetición del coro con fuerza y final extendido.",
+      "lines": [
+        {
+          "lyric": "Because maybe / You're gonna be the one that saves me",
+          "guitar": "| Cadd9 | Em7 | G | Em7 |",
+          "bass": "| C - | E - | G - | E - |"
+        },
+        {
+          "lyric": "And after all / You're my wonderwall",
+          "guitar": "| Cadd9 | Em7 | G | Em7 |",
+          "bass": "| C - | E - | G - | E - |"
+        },
+        {
+          "lyric": "I said maybe / You're gonna be the one that saves me",
+          "guitar": "| Cadd9 | Em7 | G | Em7 |",
+          "bass": "| C - | E - | G - | E - |"
+        },
+        {
+          "lyric": "You're gonna be the one that saves me",
+          "guitar": "| Cadd9 | Em7 | G | Em7 |",
+          "bass": "| C - | E - | G - | E - |"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "description": "Cierre repetido del motivo de coro, fade-out.",
+      "lines": [
+        {
+          "lyric": "You're gonna be the one that saves me (repeat)",
+          "guitar": "| Cadd9 | Em7 | G | Em7 |  ×4",
+          "bass": "| C - | E - | G - | E - |",
+          "annotation": "Fade al final con último Em7."
+        }
+      ]
+    }
+  ]
+}

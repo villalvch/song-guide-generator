@@ -1,0 +1,201 @@
+{
+  "fileName": "dld-el-accidente.json",
+  "title": "El Accidente",
+  "artist": "DLD",
+  "album": "Ocho",
+  "tempo": 145,
+  "key": "B minor",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "Riff de guitarra con palm-mute; bombo a negras. 4 compases.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| Bm | G | D | A |",
+          "bass": "| B - G - | D - A - |",
+          "annotation": "Entrada de voz directo al verso 1."
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse 1",
+      "description": "Textura contenida; charles cerrado en corcheas.",
+      "lines": [
+        {
+          "lyric": "Ya lo sé\nTodo lo que me perdí",
+          "guitar": "| Bm | G |",
+          "bass": "| B - - - | G - - - |"
+        },
+        {
+          "lyric": "Y hoy, que estás aquí\nAdmito que no soy feliz",
+          "guitar": "| D | A |",
+          "bass": "| D - - - | A - - - |"
+        },
+        {
+          "lyric": "Espero que\nNo guardes rencor en ti",
+          "guitar": "| Bm | G |",
+          "bass": "| B - - - | G - - - |"
+        },
+        {
+          "lyric": "Pues todo lo que te aprendí\nSe queda para siempre",
+          "guitar": "| D | A |",
+          "bass": "| D - - - | A - - - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "description": "Bajo más presente; guitarras con figura en 8ths.",
+      "lines": [
+        {
+          "lyric": "Quisiera ser\nEl tiempo que en tu mente vi",
+          "guitar": "| Bm | G |",
+          "bass": "| B - - - | G - - - |"
+        },
+        {
+          "lyric": "Y hoy, sin más temor\nAdmito que ese no era yo",
+          "guitar": "| D | A |",
+          "bass": "| D - - - | A - - - |"
+        },
+        {
+          "lyric": "Espero que\nEncuentre un lugar en ti",
+          "guitar": "| Bm | G |",
+          "bass": "| B - - - | G - - - |"
+        },
+        {
+          "lyric": "Pues todo lo que te aprendí\nSe queda para siempre",
+          "guitar": "| D | A |",
+          "bass": "| D - - - | A - - - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-1",
+      "name": "Chorus",
+      "description": "Abre el hi-hat; coros doblan la melodía.",
+      "lines": [
+        {
+          "lyric": "Y después del accidente\nNo sé qué pasó, pero me hice más fuerte",
+          "guitar": "| Bm | G | D | A |",
+          "bass": "| B - | G - | D - | A - |"
+        },
+        {
+          "lyric": "Esto nunca lo vi llegar",
+          "guitar": "| Bm | G |",
+          "bass": "| B - - - | G - - - |"
+        },
+        {
+          "lyric": "Y después de estar pasmado\nDe no poder mirar a otro lado",
+          "guitar": "| D | A |",
+          "bass": "| D - - - | A - - - |"
+        },
+        {
+          "lyric": "Hoy, de pronto, vuelvo a caminar",
+          "guitar": "| Bm | A |",
+          "bass": "| B - - - | A - - - |",
+          "annotation": "Empuje a post/retorno."
+        }
+      ]
+    },
+    {
+      "id": "verse-3",
+      "name": "Verse 3",
+      "description": "Regresa a la dinámica del verso; pads más presentes.",
+      "lines": [
+        {
+          "lyric": "Voy por mí\nPreso de lo que un día fui",
+          "guitar": "| Bm | G |",
+          "bass": "| B - - - | G - - - |"
+        },
+        {
+          "lyric": "Y hoy, que estás aquí\nAdmito que no soy feliz",
+          "guitar": "| D | A |",
+          "bass": "| D - - - | A - - - |"
+        },
+        {
+          "lyric": "Espero que\nNo guardes rencor en ti",
+          "guitar": "| Bm | G |",
+          "bass": "| B - - - | G - - - |"
+        },
+        {
+          "lyric": "Pues todo lo que te aprendí\nSe queda para siempre",
+          "guitar": "| D | A |",
+          "bass": "| D - - - | A - - - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-2",
+      "name": "Chorus (Repeat)",
+      "description": "Misma progresión; más capas y contramelodías.",
+      "lines": [
+        {
+          "lyric": "Y después del accidente\nNo sé qué pasó, pero me hice más fuerte",
+          "guitar": "| Bm | G | D | A |",
+          "bass": "| B - | G - | D - | A - |"
+        },
+        {
+          "lyric": "Esto nunca lo vi llegar",
+          "guitar": "| Bm | G |",
+          "bass": "| B - - - | G - - - |"
+        },
+        {
+          "lyric": "Y después de estar pasmado\nDe no poder mirar a otro lado",
+          "guitar": "| D | A |",
+          "bass": "| D - - - | A - - - |"
+        },
+        {
+          "lyric": "Hoy, de pronto, vuelvo a caminar",
+          "guitar": "| Bm | A |",
+          "bass": "| B - - - | A - - - |"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge / Vamp “Voy a caminar”",
+      "description": "Crescendo; toms y octavas en guitarra. Repite motivo.",
+      "lines": [
+        {
+          "lyric": "Voy a caminar\nVoy a caminar\nVoy a caminar\n¡Voy a caminar!",
+          "guitar": "| Bm | G | D | A | x2",
+          "bass": "| B - | G - | D - | A - |",
+          "annotation": "Sube cada vuelta; última con crash en 1."
+        }
+      ]
+    },
+    {
+      "id": "chorus-3",
+      "name": "Chorus (Final)",
+      "description": "Cierre grande; ad libs sobre el estribillo.",
+      "lines": [
+        {
+          "lyric": "Y después del accidente\nNo sé qué pasó, pero me hice más fuerte",
+          "guitar": "| Bm | G | D | A |",
+          "bass": "| B - | G - | D - | A - |"
+        },
+        {
+          "lyric": "Esto nunca lo vi llegar",
+          "guitar": "| Bm | G |",
+          "bass": "| B - - - | G - - - |"
+        },
+        {
+          "lyric": "Y después de estar pasmado\nDe no poder mirar a otro lado",
+          "guitar": "| D | A |",
+          "bass": "| D - - - | A - - - |"
+        },
+        {
+          "lyric": "Hoy, de pronto, vuelvo a caminar",
+          "guitar": "| Bm | (hold) |",
+          "bass": "| B ~~~~~ |",
+          "annotation": "Corte final en Bm (anacrusa opcional a A para live)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "title": "Mr. Brightside",
+  "artist": "The Killers",
+  "album": "Hot Fuss",
+  "tempo": 148,
+  "key": "C# minor",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "8 bars. Lead plays the signature octave riff; bass and kick enter on bar 5. Tight hi-hat eighths.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| C#m  | E  | G#m  | B |  x2",
+          "bass": "| (rest)  | (rest)  | (rest)  | (rest) |  then  | C#  -  E  - | G#  -  B  - | C#  -  E  - | G#  -  B  - |",
+          "drums": "Bars 1–4: count feel, closed HH ghosts; Bars 5–8: kick 4-on-the-floor + HH 8ths"
+        }
+      ],
+      "annotation": "Hard stop into Verse 1 vocal on beat 1 (no fill)."
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse 1",
+      "description": "Palm-muted eighths with steady downstroke drive.",
+      "lines": [
+        {
+          "lyric": "Coming out of my cage, and I've been doing just fine",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "Gotta, gotta be down because I want it all",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "It started out with a kiss, how did it end up like this?",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "It was only a kiss, it was only a kiss",
+          "guitar": "| C#m  | E  | A  | E |",
+          "bass": "| C#  -  E  - | A  -  E  - |"
+        },
+        {
+          "lyric": "Now I'm falling asleep, and she's calling a cab",
+          "guitar": "| C#m  | E  | C#m  | E |",
+          "bass": "| C#  -  E  - | C#  -  E  - |"
+        },
+        {
+          "lyric": "While he's having a smoke, and she's taking a drag",
+          "guitar": "| G#m  | B  | A  | E |",
+          "bass": "| G#  -  B  - | A  -  E  - |"
+        },
+        {
+          "lyric": "Now they're going to bed, and my stomach is sick",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "And it's all in my head, but she's touching his chest now",
+          "guitar": "| A  | E  | B  | B |",
+          "bass": "| A  -  E  - | B  -  B  - |"
+        },
+        {
+          "lyric": "He takes off her dress now, let me go",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |",
+          "annotation": "Break to four-bar build into pre-chorus"
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus-1",
+      "name": "Pre-Chorus",
+      "description": "Hi-hat opens, guitars keep the 16th-note figure.",
+      "lines": [
+        {
+          "lyric": "I just can't look, it's killing me",
+          "guitar": "| A  | E  | B  | B |",
+          "bass": "| A  -  E  - | B  -  B  - |"
+        },
+        {
+          "lyric": "And taking control",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-1",
+      "name": "Chorus",
+      "lines": [
+        {
+          "lyric": "Jealousy, turning saints into the sea",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "Swimming through sick lullabies, choking on your alibis",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "But it's just the price I pay, destiny is calling me",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |"
+        },
+        {
+          "lyric": "Open up my eager eyes, 'cause I'm Mr. Brightside",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |",
+          "annotation": "Crash accents on beats 1 & 3"
+        }
+      ]
+    },
+    {
+      "id": "instrumental-break-1",
+      "name": "Instrumental Break",
+      "description": "4-bar turnaround with lead octave motif; resets energy for Verse 2.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |",
+          "drums": "Ride stays closed; add small fill on last bar to set Verse 2"
+        }
+      ],
+      "annotation": "Straight into Verse 2—no vocal pick-up."
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "description": "Repeat first verse with added tambourine layer.",
+      "lines": [
+        {
+          "lyric": "I'm coming out of my cage, and I've been doing just fine",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "Gotta, gotta be down because I want it all",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "It started out with a kiss, how did it end up like this?",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "It was only a kiss, it was only a kiss",
+          "guitar": "| C#m  | E  | A  | E |",
+          "bass": "| C#  -  E  - | A  -  E  - |"
+        },
+        {
+          "lyric": "Now I'm falling asleep, and she's calling a cab",
+          "guitar": "| C#m  | E  | C#m  | E |",
+          "bass": "| C#  -  E  - | C#  -  E  - |"
+        },
+        {
+          "lyric": "While he's having a smoke, and she's taking a drag",
+          "guitar": "| G#m  | B  | A  | E |",
+          "bass": "| G#  -  B  - | A  -  E  - |"
+        },
+        {
+          "lyric": "Now they're going to bed, and my stomach is sick",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "And it's all in my head, but she's touching his chest now",
+          "guitar": "| A  | E  | B  | B |",
+          "bass": "| A  -  E  - | B  -  B  - |"
+        },
+        {
+          "lyric": "He takes off her dress now, let me go",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |"
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus-2",
+      "name": "Pre-Chorus",
+      "description": "Snare on every beat, vocal doubles engage.",
+      "lines": [
+        {
+          "lyric": "'Cause I just can't look, it's killing me",
+          "guitar": "| A  | E  | B  | B |",
+          "bass": "| A  -  E  - | B  -  B  - |"
+        },
+        {
+          "lyric": "And taking control",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |",
+          "annotation": "Push into final chorus"
+        }
+      ]
+    },
+    {
+      "id": "chorus-2",
+      "name": "Chorus",
+      "description": "Identical progression with added backing vocals.",
+      "lines": [
+        {
+          "lyric": "Jealousy, turning saints into the sea",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "Swimming through sick lullabies, choking on your alibis",
+          "guitar": "| C#m  | E  | G#m  | B |",
+          "bass": "| C#  -  E  - | G#  -  B  - |"
+        },
+        {
+          "lyric": "But it's just the price I pay, destiny is calling me",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |"
+        },
+        {
+          "lyric": "Open up my eager eyes, 'cause I'm Mr. Brightside",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |",
+          "repeat": "x2 with outro vocals"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "description": "Four-bar vamp with vocal mantra and delayed guitar octaves.",
+      "lines": [
+        {
+          "lyric": "I never",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |"
+        },
+        {
+          "lyric": "I never",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |"
+        },
+        {
+          "lyric": "I never",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |"
+        },
+        {
+          "lyric": "I never",
+          "guitar": "| C#m  | B  | A  | E |",
+          "bass": "| C#  -  B  - | A  -  E  - |",
+          "annotation": "Final hold on E with dotted quarter delay"
+        }
+      ]
+    }
+  ]
+}

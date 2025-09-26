@@ -1,0 +1,130 @@
+{
+  "fileName": "acdc-shoot-to-thrill.json",
+  "title": "Shoot to Thrill",
+  "artist": "AC/DC",
+  "album": "Back In Black",
+  "tempo": 141,
+  "key": "D major",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro (Riff)",
+      "description": "Long held A5 riff with signature A–C–C#–A chromatic figure; establishes groove. Drums & bass enter after repeat.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| A5 (hold) | A5 | A5 (A C C# A) | A5 |  x2",
+          "bass": "| A - | A - | A - | A - |",
+          "annotation": "Riff repeats; guitars layer (lead harmony) on the A–C–C#–A motif. See lesson transcription.  [oai_citation:1‡The Music Dept -](https://themusicdept.com/wp-content/uploads/2016/05/Guitar-Lesson-ACDC-Shoot-To-Thrill.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "verse",
+      "name": "Verse",
+      "description": "Driving power-chord verse using G5/A over D/A alternation; muted chugs and steady backbeat.",
+      "lines": [
+        {
+          "lyric": "All you women who want a man of the street / But don't know which way you wanna turn",
+          "guitar": "| G5/A  |  D/A  |  G5/A  |  D/A  |",
+          "bass": "| G/A - | D/A - | G/A - | D/A - |"
+        },
+        {
+          "lyric": "Just keep a-comin', and put your hand out to me / 'Cause I'm the one who's gonna make you burn",
+          "guitar": "| G5/A  |  D/A  |  A5  |  A5 |",
+          "bass": "| G/A - | D/A - | A - | A - |",
+          "annotation": "Repeat this 4-bar verse pattern as in the recording.  [oai_citation:2‡The Music Dept -](https://themusicdept.com/wp-content/uploads/2016/05/Guitar-Lesson-ACDC-Shoot-To-Thrill.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus",
+      "name": "Pre-Chorus",
+      "description": "Power-chord lift (C5 / G5 / C5) building into the E7#9 vamp before the chorus.",
+      "lines": [
+        {
+          "lyric": "I'm like evil, I get under your skin / Just like a bomb that's ready to blow",
+          "guitar": "| C5  G5  |  C5  |  C5 (hold) |",
+          "bass": "| C - G - | C - | C - |"
+        },
+        {
+          "lyric": " 'Cause I'm illegal, I got everything / That all you women might need to know",
+          "guitar": "| D5  A5  |  D5  |  E7#9  |  E7#9 |",
+          "bass": "| D - A - | D - | E - | E - |",
+          "annotation": "E7#9 vamp (the Hendrix-style dirty chord) cues chorus entry.  [oai_citation:3‡The Music Dept -](https://themusicdept.com/wp-content/uploads/2016/05/Guitar-Lesson-ACDC-Shoot-To-Thrill.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "name": "Chorus",
+      "description": "Open, anthemic chorus with A5 → G5 → D progression; big vocals and stomping rhythm.",
+      "lines": [
+        {
+          "lyric": "Shoot to thrill, play to kill / Too many women with too many pills",
+          "guitar": "| A5 / / / | G5 / / / | D / / / | D / / / |",
+          "bass": "| A - - - | G - - - | D - - - | D - - - |"
+        },
+        {
+          "lyric": "Shoot to thrill, play to kill / I got my gun at the ready, gonna fire at will",
+          "guitar": "| A5 / / / | G5 / / / | D / / / | D / / / |",
+          "bass": "| A - - - | G - - - | D - - - | D - - - |",
+          "annotation": "Chorus pattern repeats; hold final D on last repeat.  [oai_citation:4‡The Music Dept -](https://themusicdept.com/wp-content/uploads/2016/05/Guitar-Lesson-ACDC-Shoot-To-Thrill.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "interlude",
+      "name": "Interlude / Groove",
+      "description": "G5 / D/A alternation and fills; leads into solo. Muted chugs with occasional melodic fills.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| G5 / D/A G5 | / D/A / (fill) |  x4",
+          "bass": "| G - | D/A - |",
+          "annotation": "Typical AC/DC interlude groove—use palm-mute and accented downstrokes.  [oai_citation:5‡The Music Dept -](https://themusicdept.com/wp-content/uploads/2016/05/Guitar-Lesson-ACDC-Shoot-To-Thrill.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "name": "Guitar Solo",
+      "description": "Solo section sits over C5/G5/C5 vamp then returns to D5/A5 and E7#9 vamp before final choruses.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| C5 G5 / C5 / | C5 / / / | D5 A5 / D5 | (D hold) | E7#9 / / / | E7#9 / / |",
+          "bass": "| C - | G - | C - | D - A - | D - | E - |",
+          "annotation": "Solo follows pentatonic/blues phrasing; see tab lesson for exact licks.  [oai_citation:6‡The Music Dept -](https://themusicdept.com/wp-content/uploads/2016/05/Guitar-Lesson-ACDC-Shoot-To-Thrill.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "break",
+      "name": "Break",
+      "description": "Simple A / G / D vamp repeated (driving four-bar repeats) to push toward final chorus/outro.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| A / / / | G / / / | D / / / | D / / / |  x8",
+          "bass": "| A - | G - | D - | D - |",
+          "annotation": "Eight-bar repeating break as in the arrangement.  [oai_citation:7‡The Music Dept -](https://themusicdept.com/wp-content/uploads/2016/05/Guitar-Lesson-ACDC-Shoot-To-Thrill.pdf)"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "description": "Final A / G/B / D vamp and E7#9 tag; repeated to finish with energetic hits.",
+      "lines": [
+        {
+          "lyric": "Shoot to thrill, play to kill (repeats to end)",
+          "guitar": "| A / / / | G/B / / / | D / / / | (E7#9 vamp tag) |",
+          "bass": "| A - | G/B - | D - | E - |",
+          "annotation": "Finish on sustained E7#9 pattern or crash on final D depending on live/studio cut.  [oai_citation:8‡The Music Dept -](https://themusicdept.com/wp-content/uploads/2016/05/Guitar-Lesson-ACDC-Shoot-To-Thrill.pdf)"
+        }
+      ]
+    }
+  ]
+}

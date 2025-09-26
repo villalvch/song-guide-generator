@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Song Guide Generator
 
-## Getting Started
+This project renders a monochrome Material UI guide that maps complete song lyrics to guitar and bass progressions. Sections (intro, verse, chorus, instrumental, etc.) are grouped visually, and the layout keeps chords and bass lines aligned to each lyric line—even when the section is instrumental.
 
-First, run the development server:
+The app is built with Next.js 15 (App Router), TypeScript, and Material UI 6 on top of a black/white theme.
+
+## Quick start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit [http://localhost:3000](http://localhost:3000) to open the VillApps Tabula dashboard. From there you can build a set list with the creator panel and jump straight into any arrangement guide.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/page.tsx` renders the VillApps Tabula home with the set list creator and chooser.
+- `src/app/songs/[slug]/page.tsx` loads an individual song guide based on its slug.
+- `src/components/SongGuide.tsx` contains the responsive UI that lays out sections, lyrics, chord progressions, bass lines, and annotations.
+- `src/components/SetListCreator.tsx` provides the interactive set list builder UI.
+- `src/data/song.ts` holds the shared TypeScript types that power validation/intellisense.
+- `src/lib/songLibrary.ts` reads the JSON files in `src/songs` and surfaces metadata and guides.
+- `src/songs/` contains JSON arrangements (e.g. `the-killers-mr-brightside.json`).
+- `src/theme.ts` and `src/components/ThemeRegistry.tsx` configure the monochrome Material UI theme and Next.js cache integration.
 
-## Learn More
+## Authoring guides
 
-To learn more about Next.js, take a look at the following resources:
+The `SongGuide` component expects data shaped like:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```ts
+type GuideLine = {
+  lyric?: string; // omit for instrumental bars
+  guitar: string; // chord progression shown on the guitar lane
+  bass?: string; // optional bass line when it diverges from guitar
+  annotation?: string; // extra notes ("Hold last chord", etc.)
+  repeat?: string; // textual repeat marker (e.g. "x2")
+};
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+type SongSection = {
+  id: string;
+  name: string;
+  description?: string;
+  lines: GuideLine[];
+};
 
-## Deploy on Vercel
+type SongGuide = {
+  title: string;
+  artist: string;
+  album?: string;
+  tempo?: number;
+  key?: string;
+  timeSignature?: string;
+  sections: SongSection[];
+};
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+To add a new arrangement, drop a JSON file in `src/songs` that follows the `SongGuide` shape (see the existing file for reference). The library is scanned automatically, so new files appear on the home page with no extra wiring.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Because the JSON is type-checked through `resolveJsonModule`, TypeScript will alert you if a required property is missing or mis-typed when you build.
+
+Instrumental stretches are handled automatically—just omit the `lyric` and optionally supply an `annotation` to explain what's played.
+
+## Scripts
+
+- `npm run dev` – start the development server with Turbopack.
+- `npm run build` – create a production build.
+- `npm run start` – run a production build locally.
+- `npm run lint` – check lint rules (Next.js + TypeScript).
+
+## Deployment
+
+Any platform that supports Next.js 15 will work. Build with `npm run build` and deploy the `.next` output (Vercel is the quickest path).

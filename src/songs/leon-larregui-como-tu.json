@@ -1,0 +1,235 @@
+{
+  "fileName": "leon-larregui-como-tu.json",
+  "title": "Como Tú (Magic Music Box)",
+  "artist": "León Larregui",
+  "album": "Solstis",
+  "tempo": 130,
+  "key": "F major",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "Arpegio limpio con bombo a negras; entra bajo al segundo compás.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| Dm | F | C | Bb | Dm |",
+          "bass": "| D - F - | C - Bb - | D - - - |",
+          "annotation": "1 vuelta; voz entra en Dm."
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse",
+      "description": "Guitarra rítmica en corcheas; bajo marcado y batería ligera.",
+      "lines": [
+        {
+          "lyric": "Y a mí me gustan como tú",
+          "guitar": "| Dm |",
+          "bass": "| D - - - |"
+        },
+        {
+          "lyric": "Rebeldes y obstinadas",
+          "guitar": "| F |",
+          "bass": "| F - - - |"
+        },
+        {
+          "lyric": "Con ese glamour celestial",
+          "guitar": "| C |",
+          "bass": "| C - - - |"
+        },
+        {
+          "lyric": "De nubes en los pies",
+          "guitar": "| Bb |",
+          "bass": "| Bb - - - |"
+        },
+        {
+          "lyric": "Misteriosas como el mar",
+          "guitar": "| Dm |",
+          "bass": "| D - - - |"
+        },
+        {
+          "lyric": "Me gusta el tiempo de tu swing",
+          "guitar": "| Dm |",
+          "bass": "| D - - - |"
+        },
+        {
+          "lyric": "Me gusta como bailas",
+          "guitar": "| F |",
+          "bass": "| F - - - |"
+        },
+        {
+          "lyric": "Elegante, ultra sensual",
+          "guitar": "| C |",
+          "bass": "| C - - - |"
+        },
+        {
+          "lyric": "Vampira natural",
+          "guitar": "| Bb |",
+          "bass": "| Bb - - - |"
+        },
+        {
+          "lyric": "Te vuelves una con la noche",
+          "guitar": "| Dm  G |",
+          "bass": "| D -  G - |",
+          "annotation": "Empuja al estribillo."
+        }
+      ]
+    },
+    {
+      "id": "chorus-1",
+      "name": "Chorus",
+      "description": "Abren charles; guitarras más abiertas.",
+      "lines": [
+        {
+          "lyric": "Y me robaste el corazón",
+          "guitar": "| Bb |",
+          "bass": "| Bb - - - |"
+        },
+        {
+          "lyric": "Secuestraste la razón",
+          "guitar": "| F |",
+          "bass": "| F - - - |"
+        },
+        {
+          "lyric": "En ese magic music box",
+          "guitar": "| Bb |",
+          "bass": "| Bb - - - |"
+        },
+        {
+          "lyric": "Y me haces rodar y rodar",
+          "guitar": "| Dm  A |",
+          "bass": "| D -  A - |",
+          "annotation": "Cierre con A mayor característico."
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse",
+      "description": "Mis- mo patrón armónico del primer verso.",
+      "lines": [
+        {
+          "lyric": "Y a mí me gustan como tú",
+          "guitar": "| Dm |",
+          "bass": "| D - - - |"
+        },
+        {
+          "lyric": "Valientes y obstinadas",
+          "guitar": "| F |",
+          "bass": "| F - - - |"
+        },
+        {
+          "lyric": "Con ese glamour celestial",
+          "guitar": "| C |",
+          "bass": "| C - - - |"
+        },
+        {
+          "lyric": "De nubes en los pies",
+          "guitar": "| Bb |",
+          "bass": "| Bb - - - |"
+        },
+        {
+          "lyric": "Misteriosas como el mar",
+          "guitar": "| Dm |",
+          "bass": "| D - - - |"
+        },
+        {
+          "lyric": "Y el sonido de tu voz",
+          "guitar": "| Dm |",
+          "bass": "| D - - - |"
+        },
+        {
+          "lyric": "La luz de tu mirada",
+          "guitar": "| F |",
+          "bass": "| F - - - |"
+        },
+        {
+          "lyric": "Elegante, ultra sensual",
+          "guitar": "| C |",
+          "bass": "| C - - - |"
+        },
+        {
+          "lyric": "Vampira natural",
+          "guitar": "| Bb |",
+          "bass": "| Bb - - - |"
+        },
+        {
+          "lyric": "Te vuelves una con la noche",
+          "guitar": "| Dm  G |",
+          "bass": "| D -  G - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-2",
+      "name": "Chorus",
+      "description": "Repite progresión; suma coros y pads.",
+      "lines": [
+        {
+          "lyric": "Y me robaste el corazón",
+          "guitar": "| Bb |",
+          "bass": "| Bb - - - |"
+        },
+        {
+          "lyric": "Secuestraste la razón",
+          "guitar": "| F |",
+          "bass": "| F - - - |"
+        },
+        {
+          "lyric": "En ese magic music box",
+          "guitar": "| Bb |",
+          "bass": "| Bb - - - |"
+        },
+        {
+          "lyric": "Y me haces rodar y rodar",
+          "guitar": "| Dm  A |",
+          "bass": "| D -  A - |"
+        }
+      ]
+    },
+    {
+      "id": "hook",
+      "name": "Hook",
+      "description": "Melodía vocal con colchón de synth; batería medio tiempo.",
+      "lines": [
+        {
+          "lyric": "Uh, uh-uh-uh / Uh, uh-uh-uh / Uh, uh-uh-uh / Uh-uh-uh, uh-uh-uh, ah",
+          "guitar": "| Dm | F | C | Bb |",
+          "bass": "| D - | F - | C - | Bb - |",
+          "annotation": "2 vueltas; subir dinámica en la segunda."
+        }
+      ]
+    },
+    {
+      "id": "chorus-3",
+      "name": "Chorus (Final)",
+      "description": "Cierre con repeticiones y ad libs.",
+      "lines": [
+        {
+          "lyric": "Y me robaste el corazón / Y secuestraste la razón",
+          "guitar": "| Bb | F |",
+          "bass": "| Bb - - - | F - - - |"
+        },
+        {
+          "lyric": "En ese magic music box / Y me haces rodar y rodar",
+          "guitar": "| Bb | Dm  A |",
+          "bass": "| Bb - - - | D -  A - |"
+        },
+        {
+          "lyric": "Me robaste el corazón / Y secuestraste mi razón",
+          "guitar": "| Bb | F |",
+          "bass": "| Bb - - - | F - - - |"
+        },
+        {
+          "lyric": "En ese magic music box / Y me haces rodar y rodar",
+          "guitar": "| Bb | Dm  A |",
+          "bass": "| Bb - - - | D -  A - |",
+          "annotation": "Último acorde A deja cola; opcional cadenciar a Dm."
+        }
+      ]
+    }
+  ]
+}

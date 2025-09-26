@@ -1,0 +1,200 @@
+{
+  "fileName": "the-killers-somebody-told-me.json",
+  "title": "Somebody Told Me",
+  "artist": "The Killers",
+  "album": "Hot Fuss",
+  "tempo": 138,
+  "key": "B minor",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "8 bars. Signature synth riff doubled by guitar. Kick on every beat, hi-hat steady eighths.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| Bm  | G  | D  | A |  x2",
+          "bass": "| B - G - | D - A - |",
+          "annotation": "Riff repeats twice, vocals enter after 8 bars."
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse 1",
+      "description": "Muted guitar stabs, driving bass.",
+      "lines": [
+        {
+          "lyric": "Breakin' my back just to know your name",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "Seventeen tracks and I've had it with this game",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "A breakin' my back just to know your name",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus-1",
+      "name": "Pre-Chorus",
+      "description": "Drums open hi-hat, guitars play 8ths, vocals syncopated.",
+      "lines": [
+        {
+          "lyric": "But Heaven ain't close in a place like this",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "Anything goes but don't blink, you might miss",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "Cause Heaven ain't close in a place like this / I said Heaven ain't close in a place like this",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus-2",
+      "name": "Pre-Chorus (Build)",
+      "description": "Energy ramps with snare on every beat, synth stabs layer in.",
+      "lines": [
+        {
+          "lyric": "Bring it back down, bring it back down tonight (hoo hoo)",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "Never thought I'd let a rumor ruin my moonlight",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |",
+          "annotation": "Final bar snare fill into chorus."
+        }
+      ]
+    },
+    {
+      "id": "chorus-1",
+      "name": "Chorus",
+      "description": "Full power, guitars strum open chords, synth riff doubled.",
+      "lines": [
+        {
+          "lyric": "Well somebody told me you had a boyfriend / Who looked like a girlfriend",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "That I had in February of last year",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "It's not confidential, I've got potential",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "description": "Same groove as Verse 1, lyrics reset momentum.",
+      "lines": [
+        {
+          "lyric": "Ready let's roll onto something new",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "Takin' its toll then I'm leaving without you",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-2",
+      "name": "Chorus",
+      "description": "Repeat with more intensity.",
+      "lines": [
+        {
+          "lyric": "Well somebody told me you had a boyfriend / Who looked like a girlfriend",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "That I had in February of last year",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "It's not confidential, I've got potential / A rushing, rushing around",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "description": "Breakdown with syncopated vocals, guitar stabs.",
+      "lines": [
+        {
+          "lyric": "Pace yourself for me (for me) / I said maybe, baby, please (please)",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "But I just don't know now (baby, baby) / When all I want to do is try",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |",
+          "annotation": "Big snare fill into double chorus."
+        }
+      ]
+    },
+    {
+      "id": "chorus-3",
+      "name": "Double Chorus",
+      "description": "Chorus repeats twice, full band, layered backing vocals.",
+      "lines": [
+        {
+          "lyric": "Somebody told me you had a boyfriend / Who looked like a girlfriend",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "That I had in February of last year / It's not confidential, I've got potential",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        },
+        {
+          "lyric": "A rushing, rushing around (x2)",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "description": "Final repetitions of chorus riff, fade-out energy.",
+      "lines": [
+        {
+          "lyric": "Somebody told me (repeat, fade)",
+          "guitar": "| Bm  | G  | D  | A |",
+          "bass": "| B - G - | D - A - |",
+          "annotation": "Fade on A with synth riff."
+        }
+      ]
+    }
+  ]
+}

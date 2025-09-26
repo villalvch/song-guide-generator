@@ -1,0 +1,128 @@
+{
+  "fileName": "zoe-sone.json",
+  "title": "Soñé",
+  "artist": "Zoé",
+  "album": "Rocanlover",
+  "tempo": 83,
+  "key": "F# minor",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "Arpegio limpio sobre motivo F#m–Bm–A–D.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| F#m | Bm | A | D |  x2",
+          "bass": "| F# - | B - | A - | D - |",
+          "annotation": "Última vuelta deja espacio para la voz."
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse 1",
+      "description": "Guitarra acústica/clean en 8ths, bajo sutil.",
+      "lines": [
+        {
+          "lyric": "Ruego al tiempo aquel momento / En que mi mundo se paraba / Entre tus labios",
+          "guitar": "| F#m | Bm | A | D |",
+          "bass": "| F# - | B - | A - | D - |"
+        },
+        {
+          "lyric": "Solo para revivir / Y derretirme una vez más / Mirando tus ojos negros",
+          "guitar": "| F#m | Bm | A | D |",
+          "bass": "| F# - | B - | A - | D - |"
+        },
+        {
+          "lyric": "Tengo ganas de ser aire / Y me respires para siempre / Pues no tengo nada que perder",
+          "guitar": "| F#m | Bm | A | D |",
+          "bass": "| F# - | B - | A - | D - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-1",
+      "name": "Chorus",
+      "description": "Abre hi-hat; voces dobladas en el hook.",
+      "lines": [
+        {
+          "lyric": "Y todo el tiempo estoy pensando en ti / En el brillo del sol / En un rincón del cielo",
+          "guitar": "| D | F#m | A | Bm |",
+          "bass": "| D - | F# - | A - | B - |"
+        },
+        {
+          "lyric": "Y todo el tiempo estoy pensando en ti / En el eco del mar / Que retumba en tus ojos",
+          "guitar": "| D | F#m | A | Bm |",
+          "bass": "| D - | F# - | A - | B - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "description": "Regresa a la textura del verso; agrega pads ligeros.",
+      "lines": [
+        {
+          "lyric": "Soñé / Solo para revivir / Derretirme una vez más / Mirando tus ojos negros",
+          "guitar": "| F#m | Bm | A | D |",
+          "bass": "| F# - | B - | A - | D - |"
+        },
+        {
+          "lyric": "Tengo ganas de ser aire / Y me respires para siempre / Pues no tengo nada que perder",
+          "guitar": "| F#m | Bm | A | D |",
+          "bass": "| F# - | B - | A - | D - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-2",
+      "name": "Chorus",
+      "description": "Repite hook con mayor intensidad e instrumentación.",
+      "lines": [
+        {
+          "lyric": "Y todo el tiempo estoy pensando en ti / En el brillo del sol / Y en un rincón del cielo",
+          "guitar": "| D | F#m | A | Bm |",
+          "bass": "| D - | F# - | A - | B - |"
+        },
+        {
+          "lyric": "Y todo el tiempo estoy pensando en ti / En el eco del mar / Que retumba en tus ojos",
+          "guitar": "| D | F#m | A | Bm |",
+          "bass": "| D - | F# - | A - | B - |"
+        }
+      ]
+    },
+    {
+      "id": "hook",
+      "name": "Hook / Mantra",
+      "description": "Repetición “Soñé / y te soñé…”, sube coros.",
+      "lines": [
+        {
+          "lyric": "Y todo el tiempo estoy pensando en ti / En el brillo del sol / Y una mirada tuya",
+          "guitar": "| D | F#m | A | Bm |",
+          "bass": "| D - | F# - | A - | B - |"
+        },
+        {
+          "lyric": "Soñé / Y te soñé, y te soñé / Una vez más (repite variaciones)",
+          "guitar": "| F#m | Bm | A | D |  x2",
+          "bass": "| F# - | B - | A - | D - |",
+          "annotation": "Construye hacia el final con cortes en el último D."
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "description": "Vamp final sobre el motivo y fade/corte.",
+      "lines": [
+        {
+          "lyric": "Y te soñé (y te soñé)… Una vez más",
+          "guitar": "| D | F#m | A | Bm | D  (hold) |",
+          "bass": "| D - | F# - | A - | B - | D ~~~~~ |",
+          "annotation": "Sostenido final en D (relativo mayor)."
+        }
+      ]
+    }
+  ]
+}

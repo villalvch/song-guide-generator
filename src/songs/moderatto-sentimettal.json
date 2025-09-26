@@ -1,0 +1,136 @@
+{
+  "fileName": "moderatto-sentimettal.json",
+  "title": "Sentimettal",
+  "artist": "Moderatto",
+  "album": "¡Grrrr!",
+  "tempo": 143,
+  "key": "Bm",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "Riff punteado base: A → F#m → D → E (punteo sobre trastes 7-9).",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| A5 | F#m | D | E |",
+          "bass": "| A - | F# - | D - | E - |",
+          "annotation": "Riff punteado repitiéndose antes del coro.  [oai_citation:1‡Cifra Club](https://www.cifraclub.com.br/moderatto/sentimental/wszzsj.html?utm_source=chatgpt.com)"
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "name": "Chorus",
+      "description": "Coro: A → F#m → D → E con letra “Y entonces que me digas que no…”",
+      "lines": [
+        {
+          "lyric": "Y entonces que me digas que no / me pone triste y sentimental",
+          "guitar": "| A | F#m | D | E |",
+          "bass": "| A - | F# - | D - | E - |"
+        },
+        {
+          "lyric": "es que no puedo dormir y ya no quiero vivir / porque me falta mi otra mitad",
+          "guitar": "| A | F#m | D | E |",
+          "bass": "| A - | F# - | D - | E - |"
+        }
+      ]
+    },
+    {
+      "id": "verse",
+      "name": "Verse",
+      "description": "Versos con progresión base: F#m → D → A → D/E → E, etc.",
+      "lines": [
+        {
+          "lyric": "No puedo escuchar la radio / me hace recordar lo que oíamos tú y yo",
+          "guitar": "| F#m | D | A | D/E | E |",
+          "bass": "| F# - | D - | A - | D/E - | E - |"
+        },
+        {
+          "lyric": "Cada canción cada emoción cada palabra / que sale del transmisor",
+          "guitar": "| A | F#m | D | E |",
+          "bass": "| A - | F# - | D - | E - |"
+        },
+        {
+          "lyric": "Que es lo que tiene el locutor en contra mía / que me pone sentimental",
+          "guitar": "| A | D | E |",
+          "bass": "| A - | D - | E - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-repeat",
+      "name": "Chorus (Repeat)",
+      "description": "Repite progresión del coro con más intensidad.",
+      "lines": [
+        {
+          "lyric": "Y entonces que me digas que no / me pone triste y sentimental",
+          "guitar": "| A | F#m | D | E |",
+          "bass": "| A - | F# - | D - | E - |"
+        },
+        {
+          "lyric": "es que no puedo dormir y ya no quiero vivir / porque me falta mi otra mitad",
+          "guitar": "| A | F#m | D | E |",
+          "bass": "| A - | F# - | D - | E - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "description": "Sección “Y ahora el metal ya no es metal…” con progresión similar.",
+      "lines": [
+        {
+          "lyric": "Y ahora el metal ya no es metal / me llegan las rolas fresas, las pelis me hacen llorar",
+          "guitar": "| F#m | D | A | D/E | E |",
+          "bass": "| F# - | D - | A - | D/E - | E - |"
+        },
+        {
+          "lyric": "Calienta el sol pero es invierno aquí en mi corazón / Mis amigos me llaman no quiero salir me siento fatal",
+          "guitar": "| F#m | D | A | D/E | E |",
+          "bass": "| F# - | D - | A - | D/E - | E - |"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge / Part “Escuchando Guns and Roses…”",
+      "description": "Parte con cambio: G5, F5, etc, para la parte nostálgica.  [oai_citation:2‡LaCuerda.net](https://chords.lacuerda.net/moderatto/sentimental-2.shtml?utm_source=chatgpt.com)",
+      "lines": [
+        {
+          "lyric": "Escuchando Gun's and Roses, a los Pistols y a las Flans / Recordando aquella noche que pasamos en mi ban",
+          "guitar": "| F5 | G5 | F5 | G5 | A5 |",
+          "bass": "| F - | G - | F - | G - | A - |"
+        },
+        {
+          "lyric": "Tú ponías a Thalía, Luismi y a Titán / Mientras ya tu ritmo me encantaba hacer slam",
+          "guitar": "| F5 | G5 | A5 |",
+          "bass": "| F - | G - | A - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-final",
+      "name": "Coro Final",
+      "description": "Repetir el coro principal hasta final, con punteos del intro intercalados.",
+      "lines": [
+        {
+          "lyric": "Y entonces que me digas que no / me pone triste y sentimental",
+          "guitar": "| A | F#m | D | E |",
+          "bass": "| A - | F# - | D - | E - |"
+        },
+        {
+          "lyric": "Es que no puedo dormir y ya no quiero vivir / porque me falta mi otra mitad",
+          "guitar": "| A | F#m | D | E |",
+          "bass": "| A - | F# - | D - | E - |"
+        },
+        {
+          "lyric": "Y entonces que me digas que no / me pone triste y sentimental / es que no puedo dormir y ya no quiero vivir / porque me falta mi otra mitad",
+          "guitar": "| A | F#m | D | E |",
+          "bass": "| A - | F# - | D - | E - |"
+        }
+      ]
+    }
+  ]
+}

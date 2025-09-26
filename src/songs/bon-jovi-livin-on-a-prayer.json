@@ -1,0 +1,173 @@
+{
+  "fileName": "bon-jovi-livin-on-a-prayer.json",
+  "title": "Livin’ on a Prayer",
+  "artist": "Bon Jovi",
+  "album": "Slippery When Wet",
+  "tempo": 122,
+  "key": "E minor",
+  "timeSignature": "4/4",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "description": "Iconic talkbox riff, power chords with bass doubling.",
+      "lines": [
+        {
+          "lyric": null,
+          "guitar": "| Em | C | D | Em |",
+          "bass": "| E - | C - | D - | E - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-1",
+      "name": "Verse 1",
+      "lines": [
+        {
+          "lyric": "Tommy used to work on the docks, union's been on strike",
+          "guitar": "| Em | C | D | Em |",
+          "bass": "| E - | C - | D - | E - |"
+        },
+        {
+          "lyric": "He's down on his luck, it's tough, so tough",
+          "guitar": "| Em | C | D | Em |",
+          "bass": "| E - | C - | D - | E - |"
+        },
+        {
+          "lyric": "Gina works the diner all day, working for her man",
+          "guitar": "| Em | C | D | Em |",
+          "bass": "| E - | C - | D - | E - |"
+        },
+        {
+          "lyric": "She brings home her pay, for love, mmm, for love",
+          "guitar": "| Em | C | D | Em |",
+          "bass": "| E - | C - | D - | E - |"
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus-1",
+      "name": "Pre-Chorus",
+      "lines": [
+        {
+          "lyric": "We've gotta hold on to what we've got",
+          "guitar": "| C | D | Em | Em |",
+          "bass": "| C - | D - | E - | E - |"
+        },
+        {
+          "lyric": "It doesn't make a difference if we make it or not",
+          "guitar": "| C | D | Em | Em |",
+          "bass": "| C - | D - | E - | E - |"
+        },
+        {
+          "lyric": "We've got each other and that's a lot for love",
+          "guitar": "| C | D | Em | G |",
+          "bass": "| C - | D - | E - | G - |"
+        },
+        {
+          "lyric": "We'll give it a shot",
+          "guitar": "| C | D | Em | Em |",
+          "bass": "| C - | D - | E - | E - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-1",
+      "name": "Chorus",
+      "lines": [
+        {
+          "lyric": "Whoa, we're halfway there",
+          "guitar": "| C | D | Em | Em |",
+          "bass": "| C - | D - | E - | E - |"
+        },
+        {
+          "lyric": "Whoa oh, livin' on a prayer",
+          "guitar": "| C | D | G | G |",
+          "bass": "| C - | D - | G - | G - |"
+        },
+        {
+          "lyric": "Take my hand, we'll make it I swear",
+          "guitar": "| C | D | Em | Em |",
+          "bass": "| C - | D - | E - | E - |"
+        },
+        {
+          "lyric": "Whoa oh, livin' on a prayer",
+          "guitar": "| C | D | G | G |",
+          "bass": "| C - | D - | G - | G - |"
+        }
+      ]
+    },
+    {
+      "id": "verse-2",
+      "name": "Verse 2",
+      "lines": [
+        {
+          "lyric": "Tommy's got his six string in hock, now he's holding in",
+          "guitar": "| Em | C | D | Em |",
+          "bass": "| E - | C - | D - | E - |"
+        },
+        {
+          "lyric": "When he used to make it talk so tough, ooh, it's tough",
+          "guitar": "| Em | C | D | Em |",
+          "bass": "| E - | C - | D - | E - |"
+        },
+        {
+          "lyric": "Gina dreams of running away, cries in the night, Tommy whispers",
+          "guitar": "| Em | C | D | Em |",
+          "bass": "| E - | C - | D - | E - |"
+        },
+        {
+          "lyric": "'Baby, it's okay, someday'",
+          "guitar": "| Em | C | D | Em |",
+          "bass": "| E - | C - | D - | E - |"
+        }
+      ]
+    },
+    {
+      "id": "pre-chorus-2",
+      "name": "Pre-Chorus (repeat)",
+      "description": "Same as first pre-chorus, slight vocal intensity build."
+    },
+    {
+      "id": "chorus-2",
+      "name": "Chorus (repeat)",
+      "description": "Same as chorus 1, extended vocal harmonies."
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "description": "Breakdown with sustained Em, builds into final chorus.",
+      "lines": [
+        {
+          "lyric": "Oh, we've gotta hold on, ready or not / You live for the fight when that's all that you've got",
+          "guitar": "| Em | C | D | Em |",
+          "bass": "| E - | C - | D - | E - |"
+        }
+      ]
+    },
+    {
+      "id": "chorus-3",
+      "name": "Chorus (Final, repeated)",
+      "description": "Multiple repetitions with fade out.",
+      "lines": [
+        {
+          "lyric": "Whoa, we're halfway there / Whoa oh, livin' on a prayer",
+          "guitar": "| C | D | Em | G |",
+          "bass": "| C - | D - | E - | G - |"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "description": "Fading chorus with sustained G chord.",
+      "lines": [
+        {
+          "lyric": "Take my hand, we'll make it, I swear",
+          "guitar": "| C | D | G | G |",
+          "bass": "| C - | D - | G - | G - |"
+        }
+      ]
+    }
+  ]
+}
