@@ -14,9 +14,10 @@
       "lines": [
         {
           "lyric": null,
-          "guitar": "| Bm  | G  | D  | A |  x2",
+          "guitar": "| Bm  | G  | D  | A |",
           "bass": "| B - G - | D - A - |",
-          "annotation": "Riff repeats twice, vocals enter after 8 bars."
+          "annotation": "Riff repeats twice, vocals enter after 8 bars.",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -60,7 +61,8 @@
         {
           "lyric": "Cause Heaven ain't close in a place like this / I said Heaven ain't close in a place like this",
           "guitar": "| Bm  | G  | D  | A |",
-          "bass": "| B - G - | D - A - |"
+          "bass": "| B - G - | D - A - |",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -90,7 +92,8 @@
         {
           "lyric": "Well somebody told me you had a boyfriend / Who looked like a girlfriend",
           "guitar": "| Bm  | G  | D  | A |",
-          "bass": "| B - G - | D - A - |"
+          "bass": "| B - G - | D - A - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "That I had in February of last year",
@@ -129,7 +132,8 @@
         {
           "lyric": "Well somebody told me you had a boyfriend / Who looked like a girlfriend",
           "guitar": "| Bm  | G  | D  | A |",
-          "bass": "| B - G - | D - A - |"
+          "bass": "| B - G - | D - A - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "That I had in February of last year",
@@ -139,7 +143,8 @@
         {
           "lyric": "It's not confidential, I've got potential / A rushing, rushing around",
           "guitar": "| Bm  | G  | D  | A |",
-          "bass": "| B - G - | D - A - |"
+          "bass": "| B - G - | D - A - |",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -151,13 +156,15 @@
         {
           "lyric": "Pace yourself for me (for me) / I said maybe, baby, please (please)",
           "guitar": "| Bm  | G  | D  | A |",
-          "bass": "| B - G - | D - A - |"
+          "bass": "| B - G - | D - A - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "But I just don't know now (baby, baby) / When all I want to do is try",
           "guitar": "| Bm  | G  | D  | A |",
           "bass": "| B - G - | D - A - |",
-          "annotation": "Big snare fill into double chorus."
+          "annotation": "Big snare fill into double chorus.",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -169,12 +176,14 @@
         {
           "lyric": "Somebody told me you had a boyfriend / Who looked like a girlfriend",
           "guitar": "| Bm  | G  | D  | A |",
-          "bass": "| B - G - | D - A - |"
+          "bass": "| B - G - | D - A - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "That I had in February of last year / It's not confidential, I've got potential",
           "guitar": "| Bm  | G  | D  | A |",
-          "bass": "| B - G - | D - A - |"
+          "bass": "| B - G - | D - A - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "A rushing, rushing around (x2)",

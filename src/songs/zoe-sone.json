@@ -3,7 +3,7 @@
   "title": "Soñé",
   "artist": "Zoé",
   "album": "Rocanlover",
-  "tempo": 83,
+  "tempo": 88,
   "key": "F# minor",
   "timeSignature": "4/4",
   "sections": [
@@ -14,9 +14,10 @@
       "lines": [
         {
           "lyric": null,
-          "guitar": "| F#m | Bm | A | D |  x2",
+          "guitar": "| F#m | Bm | A | D |",
           "bass": "| F# - | B - | A - | D - |",
-          "annotation": "Última vuelta deja espacio para la voz."
+          "annotation": "Última vuelta deja espacio para la voz.",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -28,17 +29,20 @@
         {
           "lyric": "Ruego al tiempo aquel momento / En que mi mundo se paraba / Entre tus labios",
           "guitar": "| F#m | Bm | A | D |",
-          "bass": "| F# - | B - | A - | D - |"
+          "bass": "| F# - | B - | A - | D - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "Solo para revivir / Y derretirme una vez más / Mirando tus ojos negros",
           "guitar": "| F#m | Bm | A | D |",
-          "bass": "| F# - | B - | A - | D - |"
+          "bass": "| F# - | B - | A - | D - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "Tengo ganas de ser aire / Y me respires para siempre / Pues no tengo nada que perder",
           "guitar": "| F#m | Bm | A | D |",
-          "bass": "| F# - | B - | A - | D - |"
+          "bass": "| F# - | B - | A - | D - |",
+          "durationMultiplier": 3
         }
       ]
     },
@@ -50,12 +54,14 @@
         {
           "lyric": "Y todo el tiempo estoy pensando en ti / En el brillo del sol / En un rincón del cielo",
           "guitar": "| D | F#m | A | Bm |",
-          "bass": "| D - | F# - | A - | B - |"
+          "bass": "| D - | F# - | A - | B - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "Y todo el tiempo estoy pensando en ti / En el eco del mar / Que retumba en tus ojos",
           "guitar": "| D | F#m | A | Bm |",
-          "bass": "| D - | F# - | A - | B - |"
+          "bass": "| D - | F# - | A - | B - |",
+          "durationMultiplier": 3
         }
       ]
     },
@@ -67,12 +73,14 @@
         {
           "lyric": "Soñé / Solo para revivir / Derretirme una vez más / Mirando tus ojos negros",
           "guitar": "| F#m | Bm | A | D |",
-          "bass": "| F# - | B - | A - | D - |"
+          "bass": "| F# - | B - | A - | D - |",
+          "durationMultiplier": 4
         },
         {
           "lyric": "Tengo ganas de ser aire / Y me respires para siempre / Pues no tengo nada que perder",
           "guitar": "| F#m | Bm | A | D |",
-          "bass": "| F# - | B - | A - | D - |"
+          "bass": "| F# - | B - | A - | D - |",
+          "durationMultiplier": 3
         }
       ]
     },
@@ -84,12 +92,14 @@
         {
           "lyric": "Y todo el tiempo estoy pensando en ti / En el brillo del sol / Y en un rincón del cielo",
           "guitar": "| D | F#m | A | Bm |",
-          "bass": "| D - | F# - | A - | B - |"
+          "bass": "| D - | F# - | A - | B - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "Y todo el tiempo estoy pensando en ti / En el eco del mar / Que retumba en tus ojos",
           "guitar": "| D | F#m | A | Bm |",
-          "bass": "| D - | F# - | A - | B - |"
+          "bass": "| D - | F# - | A - | B - |",
+          "durationMultiplier": 3
         }
       ]
     },
@@ -101,13 +111,15 @@
         {
           "lyric": "Y todo el tiempo estoy pensando en ti / En el brillo del sol / Y una mirada tuya",
           "guitar": "| D | F#m | A | Bm |",
-          "bass": "| D - | F# - | A - | B - |"
+          "bass": "| D - | F# - | A - | B - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "Soñé / Y te soñé, y te soñé / Una vez más (repite variaciones)",
-          "guitar": "| F#m | Bm | A | D |  x2",
+          "guitar": "| F#m | Bm | A | D |",
           "bass": "| F# - | B - | A - | D - |",
-          "annotation": "Construye hacia el final con cortes en el último D."
+          "annotation": "Construye hacia el final con cortes en el último D.",
+          "durationMultiplier": 3
         }
       ]
     },

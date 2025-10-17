@@ -163,9 +163,10 @@
       "lines": [
         {
           "lyric": "Voy a caminar\nVoy a caminar\nVoy a caminar\n¡Voy a caminar!",
-          "guitar": "| Bm | G | D | A | x2",
+          "guitar": "| Bm | G | D | A |",
           "bass": "| B - | G - | D - | A - |",
-          "annotation": "Sube cada vuelta; última con crash en 1."
+          "annotation": "Sube cada vuelta; última con crash en 1.",
+          "durationMultiplier": 2
         }
       ]
     },

@@ -151,7 +151,7 @@ export default function SetListCreator({ songs }: { songs: SongSummary[] }) {
   useEffect(() => {
     // Only run on client
     if (typeof window === "undefined") return;
-    
+
     if (selectedSetListId) {
       try {
         window.localStorage.setItem(LOCAL_SELECTED_KEY, selectedSetListId);

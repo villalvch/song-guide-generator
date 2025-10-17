@@ -4,6 +4,9 @@ export type GuideLine = {
     bass?: string;
     annotation?: string;
     repeat?: string;
+    timestamp?: string; // Optional timestamp in format "mm:ss.xx" or milliseconds for precise karaoke timing
+    duration?: number; // Optional duration in milliseconds for precise karaoke timing
+    durationMultiplier?: number; // Manual duration multiplier (1x, 2x, 3x, etc.) saved in JSON
 };
 
 export type SongSection = {

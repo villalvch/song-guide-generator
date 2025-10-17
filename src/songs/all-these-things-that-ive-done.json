@@ -2,7 +2,7 @@
   "title": "All These Things That I've Done",
   "artist": "The Killers",
   "album": "Hot Fuss",
-  "tempo": 116,
+  "tempo": 130,
   "key": "C major",
   "timeSignature": "4/4",
   "sections": [
@@ -96,7 +96,8 @@
         {
           "lyric": "Help me out, yeah / You know you gotta help me out, yeah",
           "guitar": "| C  | F  | C  | F |",
-          "bass": "| C - F - | C - F - |"
+          "bass": "| C - F - | C - F - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Oh, don't you put me on the back burner",
@@ -113,7 +114,8 @@
         {
           "lyric": "You know you gotta help me out, yeah / And when there's nowhere else to run",
           "guitar": "| C  | F  | C  | F |",
-          "bass": "| C - F - | C - F - |"
+          "bass": "| C - F - | C - F - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Is there room for one more son? These changes ain't changing me",
@@ -135,7 +137,8 @@
         {
           "lyric": "Yeah, you know you gotta help me out / Oh don't you put me on the back burner",
           "guitar": "| C  | F  | C  | F |",
-          "bass": "| C - F - | C - F - |"
+          "bass": "| C - F - | C - F - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "You're gonna bring yourself down, yeah (repeat)",
@@ -170,7 +173,8 @@
         {
           "lyric": "Yeah, you know you gotta help me out / Oh, don't you put me on the back burner",
           "guitar": "| C  | F  | C  | F |",
-          "bass": "| C - F - | C - F - |"
+          "bass": "| C - F - | C - F - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "You're gonna bring yourself down, yeah (repeat)",
@@ -187,18 +191,21 @@
         {
           "lyric": "Over and in, last call for sin / While everyone's lost, the battle is won",
           "guitar": "| C  | F  | C  | F |",
-          "bass": "| C - F - | C - F - |"
+          "bass": "| C - F - | C - F - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "With all these things that I've done / All these things that I've done",
           "guitar": "| Am  | G  | F  | F |",
-          "bass": "| A - G - | F - F - |"
+          "bass": "| A - G - | F - F - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "(Time, truth, and hearts) If you can hold on / If you can hold on",
           "guitar": "| C  | F  | C  | F |",
           "bass": "| C - F - | C - F - |",
-          "annotation": "Fade or final stop on C."
+          "annotation": "Fade or final stop on C.",
+          "durationMultiplier": 2
         }
       ]
     }

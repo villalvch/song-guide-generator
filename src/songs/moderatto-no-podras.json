@@ -28,17 +28,20 @@
         {
           "lyric": "Tal vez te olvides de mí / tal vez me olvide de ti, oh no",
           "guitar": "| E5 | A5 | E5 | A5 | E5 | A5 | D5 | G5 | C5 | A5 | A#5 | A5 | G5 | E5 |",
-          "bass": "| E - | A - | E - | A - | E - | A - | D - | G - | C - | A - | A# - | A - | G - | E - |"
+          "bass": "| E - | A - | E - | A - | E - | A - | D - | G - | C - | A - | A# - | A - | G - | E - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Pero esta vez aprendí / que no se debe mentir, oh no",
           "guitar": "| E5 | A5 | E5 | A5 | E5 | A5 | D5 | G5 | C5 | A5 | A#5 | A5 | G5 | E5 |",
-          "bass": "| E - | A - | E - | A - | E - | A - | D - | G - | C - | A - | A# - | A - | G - | E - |"
+          "bass": "| E - | A - | E - | A - | E - | A - | D - | G - | C - | A - | A# - | A - | G - | E - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "De una promesa viví / yo ya no quiero seguir creyendo en ti",
           "guitar": "| E5 | A5 | E5 | A5 | D5 | G5 | C5 | A5 | G5 | E5 |",
-          "bass": "| E - | A - | E - | A - | D - | G - | C - | A - | G - | E - |"
+          "bass": "| E - | A - | E - | A - | D - | G - | C - | A - | G - | E - |",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -50,22 +53,26 @@
         {
           "lyric": "Cada momento / voy tropezando en desamor / es que no queda nada entre tú y yo",
           "guitar": "| G5 | F#5 | E5 | A5 | D5 | C5 | B5 | D5 | C5 | A#5 | F#5 | B5 |",
-          "bass": "| G - | F# - | E - | A - | D - | C - | B - | D - | C - | A# - | F# - | B - |"
+          "bass": "| G - | F# - | E - | A - | D - | C - | B - | D - | C - | A# - | F# - | B - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "Si estoy llorando / no es que te extrañe el corazón / es que a tu lado aprendí el dolor",
           "guitar": "| G5 | F#5 | E5 | A5 | D5 | C5 | B5 | D5 | C5 | A#5 | F#5 | B5 |",
-          "bass": "| G - | F# - | E - | A - | D - | C - | B - | D - | C - | A# - | F# - | B - |"
+          "bass": "| G - | F# - | E - | A - | D - | C - | B - | D - | C - | A# - | F# - | B - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "No podrás olvidar que te amé / como yo nunca imaginé / Estaré en tu piel / cada momento donde estés",
           "guitar": "| C5 | B5 | E5 | D5 | C5 | B5 | E5 | D5 | C5 | B5 |",
-          "bass": "| C - | B - | E - | D - | C - | B - | E - | D - | C - | B - |"
+          "bass": "| C - | B - | E - | D - | C - | B - | E - | D - | C - | B - |",
+          "durationMultiplier": 4
         },
         {
           "lyric": "Siempre habrá un lugar / algún recuerdo que será / un eterno suspirar",
           "guitar": "| E5 | A5 | D5 | G5 | C5 | A5 | G5 | E5 |",
-          "bass": "| E - | A - | D - | G - | C - | A - | G - | E - |"
+          "bass": "| E - | A - | D - | G - | C - | A - | G - | E - |",
+          "durationMultiplier": 3
         }
       ]
     },
@@ -90,12 +97,14 @@
         {
           "lyric": "No podrás olvidar que te amé / como yo nunca imaginé / Estaré en tu piel / cada momento donde estés",
           "guitar": "| C5 | B5 | E5 | D5 | C5 | B5 | E5 | D5 | C5 | B5 |",
-          "bass": "| C - | B - | E - | D - | C - | B - | E - | D - | C - | B - |"
+          "bass": "| C - | B - | E - | D - | C - | B - | E - | D - | C - | B - |",
+          "durationMultiplier": 4
         },
         {
           "lyric": "Siempre habrá un lugar / algún recuerdo que será / un eterno suspirar",
           "guitar": "| E5 | A5 | D5 | G5 | C5 | A5 | G5 | E5 |",
-          "bass": "| E - | A - | D - | G - | C - | A - | G - | E - |"
+          "bass": "| E - | A - | D - | G - | C - | A - | G - | E - |",
+          "durationMultiplier": 3
         }
       ]
     }

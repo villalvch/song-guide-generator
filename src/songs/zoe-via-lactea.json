@@ -14,9 +14,10 @@
       "lines": [
         {
           "lyric": null,
-          "guitar": "| Em | C | Am | C |  x4",
+          "guitar": "| Em | C | Am | C |",
           "bass": "| E - | C - | A - | C - |",
-          "annotation": "Última vuelta prepara entrada vocal."
+          "annotation": "Última vuelta prepara entrada vocal.",
+          "durationMultiplier": 8
         }
       ]
     },
@@ -27,13 +28,15 @@
       "lines": [
         {
           "lyric": "Llevo tu voz en mi voz / Grabada con aerosol / Tu beso fantasma pegado en mi labio inferior / Y el mapa de tu desnudez",
-          "guitar": "| Em | C | Am | C |  x2",
-          "bass": "| E - | C - | A - | C - |"
+          "guitar": "| Em | C | Am | C |",
+          "bass": "| E - | C - | A - | C - |",
+          "durationMultiplier": 8
         },
         {
           "lyric": "Llevo el prisma de tus ojos / En mi casco de astronauta / Y la tímida aurora de tus células",
           "guitar": "| Em | C | Am | C |",
-          "bass": "| E - | C - | A - | C - |"
+          "bass": "| E - | C - | A - | C - |",
+          "durationMultiplier": 4
         }
       ]
     },
@@ -45,12 +48,14 @@
         {
           "lyric": "Y todas las noches bajo la vía láctea",
           "guitar": "| C | D | Bm | Em |",
-          "bass": "| C - | D - | B - | E - |"
+          "bass": "| C - | D - | B - | E - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Parecen eternas si tú no estás",
           "guitar": "| Am | C | G | G |",
-          "bass": "| A - | C - | G - | G - |"
+          "bass": "| A - | C - | G - | G - |",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -62,7 +67,8 @@
         {
           "lyric": "Todas las noches, desde mi ventana / Conjuro tu nombre inmortal",
           "guitar": "| C | G | C | G | C | G | C | D | Em |",
-          "bass": "| C - | G - | C - | G - | C - | G - | C - | D - | E - |"
+          "bass": "| C - | G - | C - | G - | C - | G - | C - | D - | E - |",
+          "durationMultiplier": 4
         }
       ]
     },
@@ -73,13 +79,15 @@
       "lines": [
         {
           "lyric": "Y a veces llora mi piel / Cuando se empaña de anhelo / Se infla mi mente con tantos recuerdos / Que ya no me puedo dormir",
-          "guitar": "| Em | C | Am | C |  x2",
-          "bass": "| E - | C - | A - | C - |"
+          "guitar": "| Em | C | Am | C |",
+          "bass": "| E - | C - | A - | C - |",
+          "durationMultiplier": 4
         },
         {
           "lyric": "Y en la alfombra de tus sueños / Soy el rayo vagabundo / Y desmaya, y dolece / Pero no se apaga",
           "guitar": "| Em | C | Am | C |",
-          "bass": "| E - | C - | A - | C - |"
+          "bass": "| E - | C - | A - | C - |",
+          "durationMultiplier": 4
         }
       ]
     },
@@ -91,12 +99,14 @@
         {
           "lyric": "Y todas las noches bajo la vía láctea / Parecen eternas si tú no estás",
           "guitar": "| C | D | Bm | Em |",
-          "bass": "| C - | D - | B - | E - |"
+          "bass": "| C - | D - | B - | E - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Todas las noches, desde mi ventana / Conjuro tu nombre inmortal",
           "guitar": "| Am | C | G | G |",
-          "bass": "| A - | C - | G - | G - |"
+          "bass": "| A - | C - | G - | G - |",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -108,7 +118,8 @@
         {
           "lyric": "Todas las noches, desde mi ventana / Conjuro tu nombre inmortal",
           "guitar": "| C | G | C | G | C | G | C | D | Em |",
-          "bass": "| C - | G - | C - | G - | C - | G - | C - | D - | E - |"
+          "bass": "| C - | G - | C - | G - | C - | G - | C - | D - | E - |",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -120,13 +131,15 @@
         {
           "lyric": "Vía láctea, vía láctea, vía láctea / Si tú no estás",
           "guitar": "| C | G | C | G |",
-          "bass": "| C - | G - | C - | G - |"
+          "bass": "| C - | G - | C - | G - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Vía láctea, vía láctea, vía láctea / Y sé que te vuelvo a encontrar",
           "guitar": "| C | D | Em | Em |",
           "bass": "| C - | D - | E - | E - |",
-          "annotation": "Mantén Em para salida o fade."
+          "annotation": "Mantén Em para salida o fade.",
+          "durationMultiplier": 2
         }
       ]
     }

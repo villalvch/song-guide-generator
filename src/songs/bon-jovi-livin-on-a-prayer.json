@@ -141,7 +141,8 @@
         {
           "lyric": "Oh, we've gotta hold on, ready or not / You live for the fight when that's all that you've got",
           "guitar": "| Em | C | D | Em |",
-          "bass": "| E - | C - | D - | E - |"
+          "bass": "| E - | C - | D - | E - |",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -153,7 +154,8 @@
         {
           "lyric": "Whoa, we're halfway there / Whoa oh, livin' on a prayer",
           "guitar": "| C | D | Em | G |",
-          "bass": "| C - | D - | E - | G - |"
+          "bass": "| C - | D - | E - | G - |",
+          "durationMultiplier": 2
         }
       ]
     },

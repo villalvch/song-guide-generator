@@ -29,13 +29,15 @@
         {
           "lyric": "Welcome to the jungle, we got fun and games / We got everything you want, honey, we know the names",
           "guitar": "| A5 | G5 | D5 | A5 |",
-          "bass": "| A - | G - | D - | A - |"
+          "bass": "| A - | G - | D - | A - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "We are the people that can find whatever you may need / If you got the money, honey, we got your disease",
           "guitar": "| A5 | G5 | D5 | A5 |",
           "bass": "| A - | G - | D - | A - |",
-          "annotation": "Repeat pattern; add Slash fills between lyrical lines as in the recording."
+          "annotation": "Repeat pattern; add Slash fills between lyrical lines as in the recording.",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -47,7 +49,8 @@
         {
           "lyric": "It's a jungle, welcome to the jungle / Watch it bring you to your knees",
           "guitar": "| C5 | G5 | C5 | (fill) |",
-          "bass": "| C - | G - | C - |"
+          "bass": "| C - | G - | C - |",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -59,12 +62,14 @@
         {
           "lyric": "Welcome to the jungle / I wanna see you bleed",
           "guitar": "| A5 / / / | G5 / / / | D5 / / / | A5 / / / |",
-          "bass": "| A - - - | G - - - | D - - - | A - - - |"
+          "bass": "| A - - - | G - - - | D - - - | A - - - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "And when you're high you never want to come down / Down, down, down",
           "guitar": "| A5 / / / | G5 / / / | D5 / / / | A5 / / / |",
-          "bass": "| A - - - | G - - - | D - - - | A - - - |"
+          "bass": "| A - - - | G - - - | D - - - | A - - - |",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -75,9 +80,10 @@
       "lines": [
         {
           "lyric": null,
-          "guitar": "| A5 | G5 | A5 | G5 |  x4",
+          "guitar": "| A5 | G5 | A5 | G5 |",
           "bass": "| A - | G - | A - | G - |",
-          "annotation": "Vamp repeats lead into solo section; tastefully add fills."
+          "annotation": "Vamp repeats lead into solo section; tastefully add fills.",
+          "durationMultiplier": 4
         }
       ]
     },
@@ -103,7 +109,8 @@
           "lyric": "Welcome to the jungle / It's gonna bring you down",
           "guitar": "| A5 / / / | G5 / / / | D5 / / / | A5 (hold) |",
           "bass": "| A - - - | G - - - | D - - - | A ~~~~~ |",
-          "annotation": "End with big crashes; live arrangements sometimes extend vamp for audience callouts."
+          "annotation": "End with big crashes; live arrangements sometimes extend vamp for audience callouts.",
+          "durationMultiplier": 2
         }
       ]
     }

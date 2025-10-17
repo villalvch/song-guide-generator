@@ -38,27 +38,32 @@
         {
           "lyric": "Si anduve con este y con aquel / Con esta y con aquella / Con esto y con aquello",
           "guitar": "| Dm | F | G | C |",
-          "bass": "| D - | F - | G - | C - |"
+          "bass": "| D - | F - | G - | C - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "Que, te vas a deshacer de mí / No, no digas nada te comprendo",
           "guitar": "| C | Cmaj7 |",
-          "bass": "| C - | C - |"
+          "bass": "| C - | C - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Que temes que un hombre como yo / Te va hacer mucho mal y eso no es cierto",
           "guitar": "| Am | F | Dm | F |",
-          "bass": "| A - | F - | D - | F - |"
+          "bass": "| A - | F - | D - | F - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Yo he rodado de acá para allá / Fui de todo y sin medida",
           "guitar": "| G | C |",
-          "bass": "| G - | C - |"
+          "bass": "| G - | C - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Pero te juro por Dios que nunca llorarás / Por lo que fue mi vida",
           "guitar": "| F | G | C |",
-          "bass": "| F - | G - | C - |"
+          "bass": "| F - | G - | C - |",
+          "durationMultiplier": 2
         }
       ]
     },
@@ -70,42 +75,50 @@
         {
           "lyric": "Que, al fin te lo han contado amor / Seguro que te han dicho ten cuidado",
           "guitar": "| C | Cmaj7 | Am | F |",
-          "bass": "| C - | C - | A - | F - |"
+          "bass": "| C - | C - | A - | F - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Que un hombre que ha sido como yo / Acaba por volver a su pasado",
           "guitar": "| Dm | F | G | C |",
-          "bass": "| D - | F - | G - | C - |"
+          "bass": "| D - | F - | G - | C - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "No, no puedo responder amor / Lo único que sé es que te amo",
           "guitar": "| C | Cmaj7 | Am | F |",
-          "bass": "| C - | C - | A - | F - |"
+          "bass": "| C - | C - | A - | F - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Y eso no hay fuerza ni ley / Que lo pueda mover eso es sagrado",
           "guitar": "| Dm | F | G | C |",
-          "bass": "| D - | F - | G - | C - |"
+          "bass": "| D - | F - | G - | C - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Yo he rodado de acá para allá / Fui de todo y sin medida",
           "guitar": "| F | G | C |",
-          "bass": "| F - | G - | C - |"
+          "bass": "| F - | G - | C - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Pero te juro por Dios que nunca llorarás / Por lo que fue mi vida",
           "guitar": "| F | G | C |",
-          "bass": "| F - | G - | C - |"
+          "bass": "| F - | G - | C - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Yo he rodado de acá para allá / Fui de todo y sin medida",
           "guitar": "| F | G | C |",
-          "bass": "| F - | G - | C - |"
+          "bass": "| F - | G - | C - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Pero te juro por Dios tú no pagarás / Por lo que fue mi vida",
           "guitar": "| F | G | C |",
-          "bass": "| F - | G - | C - |"
+          "bass": "| F - | G - | C - |",
+          "durationMultiplier": 2
         }
       ]
     },

@@ -10,7 +10,7 @@
     {
       "id": "intro",
       "name": "Intro",
-      "description": "Arpegio / clean guitars con progresión C → Em → Am → F → Dm → G → Fm (repetido).  [oai_citation:1‡Cifra Club](https://www.cifraclub.com/motel/dime-ven/?utm_source=chatgpt.com)",
+      "description": "Arpegio / clean guitars con progresión C → Em → Am → F → Dm → G → Fm (repetido).",
       "lines": [
         {
           "lyric": null,
@@ -28,17 +28,20 @@
         {
           "lyric": "Siento que me tocas sin ver / Que te apareces detrás de la pared / Detrás de mis recuerdos",
           "guitar": "| C | Em | Am | Fm |",
-          "bass": "| C - | E - | A - | F - |"
+          "bass": "| C - | E - | A - | F - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "Y siento las caricias de ayer / Aquellos labios que busco sin saber / Te quiero ver por dentro",
           "guitar": "| C | Em | Am | Fm |",
-          "bass": "| C - | E - | A - | F - |"
+          "bass": "| C - | E - | A - | F - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "Y entre las llamadas busqué / Un mensaje oculto encontré / Y es que quiero saber",
           "guitar": "| Dm | Em | F | G |",
-          "bass": "| D - | E - | F - | G - |"
+          "bass": "| D - | E - | F - | G - |",
+          "durationMultiplier": 3
         }
       ]
     },
@@ -50,12 +53,14 @@
         {
           "lyric": "Dime que me crees, dime que me crees / Dime que sientes cuando me ves / O cuando me voy, cuando no estoy / Dime ven ven dime ven ven dime",
           "guitar": "| C | Am | F | Fm |",
-          "bass": "| C - | A - | F - | F - |"
+          "bass": "| C - | A - | F - | F - |",
+          "durationMultiplier": 4
         },
         {
           "lyric": "Dime otra vez, “nunca te olvidé” / Dime que quieres volverme a ver / Sin importar lo que vendrá / Dime ven ven dime ven ven dime",
           "guitar": "| C | Am | F | Fm |",
-          "bass": "| C - | A - | F - | F - |"
+          "bass": "| C - | A - | F - | F - |",
+          "durationMultiplier": 4
         }
       ]
     },
@@ -67,17 +72,20 @@
         {
           "lyric": "Cada espacio, cada lugar / Cada palabra inmortal que has repetido / Grabo en mi cuerpo tu sonido",
           "guitar": "| C | Em | Am | Fm |",
-          "bass": "| C - | E - | A - | F - |"
+          "bass": "| C - | E - | A - | F - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "Y cada vez que quiero soñar / Solo hace falta pensar en el inicio / Y en lo que nos traerá el destino",
           "guitar": "| C | Em | Am | Fm |",
-          "bass": "| C - | E - | A - | F - |"
+          "bass": "| C - | E - | A - | F - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "Busco en las palabras la fe / Las caricias fieles de ayer / Porque quiero saber",
           "guitar": "| Dm | Em | F | G |",
-          "bass": "| D - | E - | F - | G - |"
+          "bass": "| D - | E - | F - | G - |",
+          "durationMultiplier": 3
         }
       ]
     },
@@ -89,12 +97,14 @@
         {
           "lyric": "Dime que me crees, dime que me crees / Dime que sientes cuando me ves / O cuando me voy, cuando no estoy / Dime ven ven dime ven ven dime",
           "guitar": "| C | Am | F | Fm |",
-          "bass": "| C - | A - | F - | F - |"
+          "bass": "| C - | A - | F - | F - |",
+          "durationMultiplier": 4
         },
         {
           "lyric": "Dime otra vez, “nunca te olvidé” / Dime que quieres volverme a ver / Sin importar lo que vendrá / Dime ven ven dime ven ven dime",
           "guitar": "| C | Am | F | Fm |",
-          "bass": "| C - | A - | F - | F - |"
+          "bass": "| C - | A - | F - | F - |",
+          "durationMultiplier": 4
         }
       ]
     },

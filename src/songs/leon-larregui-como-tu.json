@@ -199,7 +199,8 @@
           "lyric": "Uh, uh-uh-uh / Uh, uh-uh-uh / Uh, uh-uh-uh / Uh-uh-uh, uh-uh-uh, ah",
           "guitar": "| Dm | F | C | Bb |",
           "bass": "| D - | F - | C - | Bb - |",
-          "annotation": "2 vueltas; subir dinámica en la segunda."
+          "annotation": "2 vueltas; subir dinámica en la segunda.",
+          "durationMultiplier": 4
         }
       ]
     },
@@ -211,23 +212,27 @@
         {
           "lyric": "Y me robaste el corazón / Y secuestraste la razón",
           "guitar": "| Bb | F |",
-          "bass": "| Bb - - - | F - - - |"
-        },
-        {
-          "lyric": "En ese magic music box / Y me haces rodar y rodar",
-          "guitar": "| Bb | Dm  A |",
-          "bass": "| Bb - - - | D -  A - |"
-        },
-        {
-          "lyric": "Me robaste el corazón / Y secuestraste mi razón",
-          "guitar": "| Bb | F |",
-          "bass": "| Bb - - - | F - - - |"
+          "bass": "| Bb - - - | F - - - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "En ese magic music box / Y me haces rodar y rodar",
           "guitar": "| Bb | Dm  A |",
           "bass": "| Bb - - - | D -  A - |",
-          "annotation": "Último acorde A deja cola; opcional cadenciar a Dm."
+          "durationMultiplier": 2
+        },
+        {
+          "lyric": "Me robaste el corazón / Y secuestraste mi razón",
+          "guitar": "| Bb | F |",
+          "bass": "| Bb - - - | F - - - |",
+          "durationMultiplier": 2
+        },
+        {
+          "lyric": "En ese magic music box / Y me haces rodar y rodar",
+          "guitar": "| Bb | Dm  A |",
+          "bass": "| Bb - - - | D -  A - |",
+          "annotation": "Último acorde A deja cola; opcional cadenciar a Dm.",
+          "durationMultiplier": 2
         }
       ]
     }

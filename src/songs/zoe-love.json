@@ -3,7 +3,7 @@
   "title": "Love",
   "artist": "Zoé",
   "album": "Rocanlover",
-  "tempo": 79,
+  "tempo": 168,
   "key": "Db major",
   "timeSignature": "4/4",
   "sections": [
@@ -23,34 +23,38 @@
     {
       "id": "verse-1",
       "name": "Verse 1",
-      "description": "Introducción de voz, acordes según Cifra Club / La Cuerda.  [oai_citation:1‡Cifra Club](https://www.cifraclub.com/zoe/love/?utm_source=chatgpt.com)",
+      "description": "Introducción de voz, acordes según La Cuerda.",
       "lines": [
         {
           "lyric": "En tu planeta me quedé / Fue por un tiempo y nunca fue mi plan",
           "guitar": "| G# | Cm | B | D# | A |",
-          "bass": "| G# - | C# - | B - | D# - | A - |"
+          "bass": "| G# - | C# - | B - | D# - | A - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Pero mi nave se averió / Y ahora estoy perdido aquí",
           "guitar": "| G# | Cm | B | D# |",
-          "bass": "| G# - | C# - | B - | D# - |"
+          "bass": "| G# - | C# - | B - | D# - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "En mañanas con tres soles / Y múltiples visiones",
           "guitar": "| C# | F# | C# | B |",
-          "bass": "| C# - | F# - | C# - | B - |"
+          "bass": "| C# - | F# - | C# - | B - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Montañas transparentes / Anémonas de luz / Partículas de amor y recuerdos de ti",
           "guitar": "| F# | C# | B | F# | C# | B |",
-          "bass": "| F# - | C# - | B - | F# - | C# - | B - |"
+          "bass": "| F# - | C# - | B - | F# - | C# - | B - |",
+          "durationMultiplier": 3
         }
       ]
     },
     {
       "id": "chorus",
       "name": "Chorus",
-      "description": "Hook repetido “Love, love, love…”, progresión: B → F# → C#  [oai_citation:2‡Cifra Club](https://www.cifraclub.com/zoe/love/?utm_source=chatgpt.com)",
+      "description": "Hook repetido Love, love, love, progresión: B → F# → C#",
       "lines": [
         {
           "lyric": "Love, love, love",
@@ -72,22 +76,26 @@
         {
           "lyric": "En tu planeta me quedé / Fue por un tiempo y nunca fue mi plan",
           "guitar": "| G# | Cm | B | D# | A |",
-          "bass": "| G# - | C# - | B - | D# - | A - |"
+          "bass": "| G# - | C# - | B - | D# - | A - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Pero mi nave se averió / Y ahora estoy perdido aquí",
           "guitar": "| G# | Cm | B | D# |",
-          "bass": "| G# - | C# - | B - | D# - |"
+          "bass": "| G# - | C# - | B - | D# - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "En montañas con tres soles / Y múltiples visiones",
           "guitar": "| C# | F# | C# | B |",
-          "bass": "| C# - | F# - | C# - | B - |"
+          "bass": "| C# - | F# - | C# - | B - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Montañas transparentes / Anémonas de luz / Partículas de amor y recuerdos de ti",
           "guitar": "| F# | C# | B | F# | C# | B |",
-          "bass": "| F# - | C# - | B - | F# - | C# - | B - |"
+          "bass": "| F# - | C# - | B - | F# - | C# - | B - |",
+          "durationMultiplier": 3
         }
       ]
     },

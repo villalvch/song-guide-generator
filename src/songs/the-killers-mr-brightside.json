@@ -2,7 +2,7 @@
   "title": "Mr. Brightside",
   "artist": "The Killers",
   "album": "Hot Fuss",
-  "tempo": 148,
+  "tempo": 147,
   "key": "C# minor",
   "timeSignature": "4/4",
   "sections": [
@@ -13,9 +13,10 @@
       "lines": [
         {
           "lyric": null,
-          "guitar": "| C#m  | E  | G#m  | B |  x2",
+          "guitar": "| C#m  | E  | G#m  | B |",
           "bass": "| (rest)  | (rest)  | (rest)  | (rest) |  then  | C#  -  E  - | G#  -  B  - | C#  -  E  - | G#  -  B  - |",
-          "drums": "Bars 1–4: count feel, closed HH ghosts; Bars 5–8: kick 4-on-the-floor + HH 8ths"
+          "drums": "Bars 1–4: count feel, closed HH ghosts; Bars 5–8: kick 4-on-the-floor + HH 8ths",
+          "durationMultiplier": 2
         }
       ],
       "annotation": "Hard stop into Verse 1 vocal on beat 1 (no fill)."

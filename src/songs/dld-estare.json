@@ -25,11 +25,31 @@
       "name": "Verse 1",
       "description": "Textura contenida; charles cerrado en corcheas.",
       "lines": [
-        { "lyric": "Hay vidas, hay vidas que se van", "guitar": "| B |", "bass": "| B - - - |" },
-        { "lyric": "Diciendo todo lo que hicimos mal", "guitar": "| G#m |", "bass": "| G# - - - |" },
-        { "lyric": "Frecuencias que se van sintiendo", "guitar": "| F# |", "bass": "| F# - - - |" },
-        { "lyric": "De los que quisimos más", "guitar": "| B |", "bass": "| B - - - |" },
-        { "lyric": "Y ahí estaré, estaré, estaré eh", "guitar": "| B | G#m | F# | B |", "bass": "| B - | G# - | F# - | B - |" }
+        {
+          "lyric": "Hay vidas, hay vidas que se van",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        },
+        {
+          "lyric": "Diciendo todo lo que hicimos mal",
+          "guitar": "| G#m |",
+          "bass": "| G# - - - |"
+        },
+        {
+          "lyric": "Frecuencias que se van sintiendo",
+          "guitar": "| F# |",
+          "bass": "| F# - - - |"
+        },
+        {
+          "lyric": "De los que quisimos más",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        },
+        {
+          "lyric": "Y ahí estaré, estaré, estaré eh",
+          "guitar": "| B | G#m | F# | B |",
+          "bass": "| B - | G# - | F# - | B - |"
+        }
       ]
     },
     {
@@ -37,14 +57,46 @@
       "name": "Chorus",
       "description": "Abre HH; guitarras más abiertas y coros.",
       "lines": [
-        { "lyric": "En cada hueco de un momento que recordar", "guitar": "| B |", "bass": "| B - - - |" },
-        { "lyric": "En cada cielo que te lleve a caminar", "guitar": "| G#m |", "bass": "| G# - - - |" },
-        { "lyric": "En cada otoño y en cada partícula", "guitar": "| F# |", "bass": "| F# - - - |" },
-        { "lyric": "Estaré, estaré, eh", "guitar": "| B |", "bass": "| B - - - |" },
-        { "lyric": "En el sonido del maldito despertador", "guitar": "| B |", "bass": "| B - - - |" },
-        { "lyric": "En el abrir de las persianas y a la luz del sol", "guitar": "| G#m |", "bass": "| G# - - - |" },
-        { "lyric": "En cada iluso y en cada incrédulo", "guitar": "| F# |", "bass": "| F# - - - |" },
-        { "lyric": "Estaré, estaré eh", "guitar": "| B |", "bass": "| B - - - |" }
+        {
+          "lyric": "En cada hueco de un momento que recordar",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        },
+        {
+          "lyric": "En cada cielo que te lleve a caminar",
+          "guitar": "| G#m |",
+          "bass": "| G# - - - |"
+        },
+        {
+          "lyric": "En cada otoño y en cada partícula",
+          "guitar": "| F# |",
+          "bass": "| F# - - - |"
+        },
+        {
+          "lyric": "Estaré, estaré, eh",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        },
+        {
+          "lyric": "En el sonido del maldito despertador",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        },
+        {
+          "lyric": "En el abrir de las persianas y a la luz del sol",
+          "guitar": "| G#m |",
+          "bass": "| G# - - - |"
+        },
+        {
+          "lyric": "En cada iluso y en cada incrédulo",
+          "guitar": "| F# |",
+          "bass": "| F# - - - |"
+        },
+        {
+          "lyric": "Estaré, estaré eh",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        }
       ]
     },
     {
@@ -52,11 +104,31 @@
       "name": "Verse 2",
       "description": "Mismo patrón; bajo más presente.",
       "lines": [
-        { "lyric": "Los años, los años pasarán", "guitar": "| B |", "bass": "| B - - - |" },
-        { "lyric": "Diciendo que este no será el final", "guitar": "| G#m |", "bass": "| G# - - - |" },
-        { "lyric": "Volveremos a mirar, esos ojos", "guitar": "| F# |", "bass": "| F# - - - |" },
-        { "lyric": "De los que quisimos más", "guitar": "| B |", "bass": "| B - - - |" },
-        { "lyric": "Y ahí estaré, estaré, estaré eh", "guitar": "| B | G#m | F# | B |", "bass": "| B - | G# - | F# - | B - |" }
+        {
+          "lyric": "Los años, los años pasarán",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        },
+        {
+          "lyric": "Diciendo que este no será el final",
+          "guitar": "| G#m |",
+          "bass": "| G# - - - |"
+        },
+        {
+          "lyric": "Volveremos a mirar, esos ojos",
+          "guitar": "| F# |",
+          "bass": "| F# - - - |"
+        },
+        {
+          "lyric": "De los que quisimos más",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        },
+        {
+          "lyric": "Y ahí estaré, estaré, estaré eh",
+          "guitar": "| B | G#m | F# | B |",
+          "bass": "| B - | G# - | F# - | B - |"
+        }
       ]
     },
     {
@@ -64,14 +136,46 @@
       "name": "Chorus",
       "description": "Repite con más capas (pads/coros).",
       "lines": [
-        { "lyric": "En cada hueco de un momento que recordar", "guitar": "| B |", "bass": "| B - - - |" },
-        { "lyric": "En cada cielo que te lleve a caminar", "guitar": "| G#m |", "bass": "| G# - - - |" },
-        { "lyric": "En cada otoño y en cada partícula", "guitar": "| F# |", "bass": "| F# - - - |" },
-        { "lyric": "Estaré, estaré, eh", "guitar": "| B |", "bass": "| B - - - |" },
-        { "lyric": "En el sonido del maldito despertador", "guitar": "| B |", "bass": "| B - - - |" },
-        { "lyric": "En el abrir de las persianas y en la luz del sol", "guitar": "| G#m |", "bass": "| G# - - - |" },
-        { "lyric": "En cada iluso y en cada incrédulo", "guitar": "| F# |", "bass": "| F# - - - |" },
-        { "lyric": "Estaré, estaré eh", "guitar": "| B |", "bass": "| B - - - |" }
+        {
+          "lyric": "En cada hueco de un momento que recordar",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        },
+        {
+          "lyric": "En cada cielo que te lleve a caminar",
+          "guitar": "| G#m |",
+          "bass": "| G# - - - |"
+        },
+        {
+          "lyric": "En cada otoño y en cada partícula",
+          "guitar": "| F# |",
+          "bass": "| F# - - - |"
+        },
+        {
+          "lyric": "Estaré, estaré, eh",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        },
+        {
+          "lyric": "En el sonido del maldito despertador",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        },
+        {
+          "lyric": "En el abrir de las persianas y en la luz del sol",
+          "guitar": "| G#m |",
+          "bass": "| G# - - - |"
+        },
+        {
+          "lyric": "En cada iluso y en cada incrédulo",
+          "guitar": "| F# |",
+          "bass": "| F# - - - |"
+        },
+        {
+          "lyric": "Estaré, estaré eh",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        }
       ]
     },
     {
@@ -79,10 +183,26 @@
       "name": "Puente",
       "description": "Levanta dinámica; toms y octavas de guitarra.",
       "lines": [
-        { "lyric": "En el sonido de las aves de levedad", "guitar": "| B |", "bass": "| B - - - |" },
-        { "lyric": "En cada ser que te lleve a caminar", "guitar": "| G#m |", "bass": "| G# - - - |" },
-        { "lyric": "En cada otoño y en cada partícula", "guitar": "| F# |", "bass": "| F# - - - |" },
-        { "lyric": "En las películas caseras y en el café", "guitar": "| B |", "bass": "| B - - - |" }
+        {
+          "lyric": "En el sonido de las aves de levedad",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        },
+        {
+          "lyric": "En cada ser que te lleve a caminar",
+          "guitar": "| G#m |",
+          "bass": "| G# - - - |"
+        },
+        {
+          "lyric": "En cada otoño y en cada partícula",
+          "guitar": "| F# |",
+          "bass": "| F# - - - |"
+        },
+        {
+          "lyric": "En las películas caseras y en el café",
+          "guitar": "| B |",
+          "bass": "| B - - - |"
+        }
       ],
       "annotation": "Último compás prepara corte final."
     },
@@ -90,7 +210,14 @@
       "id": "outro",
       "name": "Outro",
       "description": "Reprise del motivo; corte final.",
-      "lines": [{ "lyric": "Estaré, estaré eh", "guitar": "| B  (hold) |", "bass": "| B ~~~~~ |", "annotation": "Corte seco en 1." }]
+      "lines": [
+        {
+          "lyric": "Estaré, estaré eh",
+          "guitar": "| B  (hold) |",
+          "bass": "| B ~~~~~ |",
+          "annotation": "Corte seco en 1."
+        }
+      ]
     }
   ]
 }

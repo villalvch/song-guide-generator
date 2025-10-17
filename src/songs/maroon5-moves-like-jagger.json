@@ -16,7 +16,7 @@
           "lyric": null,
           "guitar": "| Bm | Em |",
           "bass": "| B - | E - |",
-          "annotation": "Repite para establecer la atmósfera antes del verso.  [oai_citation:1‡UkuTabs](https://ukutabs.com/m/maroon-5/moves-like-jagger/?utm_source=chatgpt.com)"
+          "annotation": "Repite para establecer la atmósfera antes del verso."
         }
       ]
     },
@@ -28,27 +28,32 @@
         {
           "lyric": "You shoot for the stars / If it feels right",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "And in for my heart / If you feel like",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "Can take me away, and make it okay / I swear I'll behave",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "You wanted control / Sure we waited / I put on a show / Now I make it",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 4
         },
         {
           "lyric": "You say I'm a kid / My ego is big / I don't give a sh*t / And it goes like this",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 4
         }
       ]
     },
@@ -60,7 +65,8 @@
         {
           "lyric": "Take me by the tongue / And I'll know you / Kiss til you're drunk / And I'll show you",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 4
         }
       ]
     },
@@ -72,7 +78,8 @@
         {
           "lyric": "You want the moves like Jagger / I got the moves like Jagger",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "I got the mooooooves like Jagger",
@@ -82,12 +89,14 @@
         {
           "lyric": "I don't even try to control you / Look into my eyes and I'll own you",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "You with the moves like Jagger / I got the moves like Jagger / I got the mooooooves like Jagger",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 3
         }
       ]
     },
@@ -99,22 +108,26 @@
         {
           "lyric": "You want to know how to make me smile / Take control, own me just for the night",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "But if I share my secret / You gonna have to keep it / Nobody else can see this",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "So watch and learn / I won't show you twice / Head to toe, ooh baby, roll me right",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "But if I share my secret / You gonna have to keep it / Nobody else can see this",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 3
         }
       ]
     },
@@ -126,22 +139,26 @@
         {
           "lyric": "And it goes like this / Take me by the tongue / And I'll know you / Kiss til you're drunk / And I'll show you",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 5
         },
         {
           "lyric": "You want the moves like Jagger / I got the moves like Jagger / I got the mooooooves like Jagger",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 3
         },
         {
           "lyric": "I don't even try to control you / Look into my eyes and I'll own you",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 2
         },
         {
           "lyric": "You with the moves like Jagger / I got the moves like Jagger / I got the mooooooves like Jagger",
           "guitar": "| Bm | D | A | Em |",
-          "bass": "| B - | D - | A - | E - |"
+          "bass": "| B - | D - | A - | E - |",
+          "durationMultiplier": 3
         }
       ]
     }
